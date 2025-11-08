@@ -1,0 +1,503 @@
+{
+  "games": [
+    {
+      "id": 28935531,
+      "follows": 28935501,
+      "alternativeIds": {
+        "livegameId": 2893553,
+        "prematchKey": 3182574882,
+        "previousKeys": []
+      },
+      "agencyIds": {"betgenius": 11753818, "betradar": 56857145},
+      "isTopGame": false,
+      "hasVideo": false,
+      "teams": [
+        {
+          "order": 0,
+          "id": 66404,
+          "name": "Brancaccio, Raul",
+          "middleName": "Brancac., R.",
+          "shortName": "Brancac.",
+          "textId": 1099511814812
+        },
+        {
+          "order": 1,
+          "id": 47155,
+          "name": "Novak, Dennis",
+          "middleName": "Novak, Denn.",
+          "shortName": "Novak",
+          "textId": 1099511793672
+        }
+      ],
+      "startTime": "2025-01-08T13:54:00Z",
+      "type": 1,
+      "sport": 2,
+      "leagueInfo": {
+        "id": 114889,
+        "name": "Tennis - Challenger Nottingham Singles",
+        "middleName": "Challenger Nottingham Singles",
+        "shortName": "Challenger Nottingham Singles",
+        "longTerm": false
+      },
+      "countryInfo": {"id": 7, "name": "England", "shortName": "England"},
+      "gameInfo": {
+        "score": "15:0",
+        "standings": [
+          {
+            "order": 0,
+            "score": "15",
+            "isServing": false,
+            "legs": [ {"score": 2} ]
+          },
+          {
+            "order": 1,
+            "score": "0",
+            "isServing": true,
+            "legs": [ {"score": 3} ]
+          }
+        ],
+        "penalties": [],
+        "timings": {"clock": 22, "unit": "Min."},
+        "legInfos": {"count": 3, "current": 1, "hasOvertimeLeg": false}
+      },
+      "startedAt": "2025-01-08T13:59:00Z",
+      "isBetbuilderCapable": false,
+      "markets": [
+        {
+          "id": 3031,
+          "follows": 1,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [1],
+          "text": "Who will win the match?",
+          "textId": 2199023255855,
+          "isPrimary": true,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 281,
+          "tips": [
+            {
+              "id": 303101,
+              "oddsId": 64150033241,
+              "text": "1",
+              "textId": 3302829850927,
+              "odds": 325
+            },
+            {
+              "id": 303103,
+              "oddsId": 64150033241,
+              "text": "2",
+              "textId": 3311419785519,
+              "odds": 133
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 5181,
+          "follows": 3031,
+          "alternativeIds": [],
+          "categoryIds": [1, 13],
+          "subcategoryIds": [],
+          "text": "Who will win the 1st set?",
+          "textId": 2199023256070,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 283,
+          "tips": [
+            {
+              "id": 518101,
+              "oddsId": 64150033261,
+              "text": "1",
+              "textId": 3302829851142,
+              "odds": 400
+            },
+            {
+              "id": 518103,
+              "oddsId": 64150033261,
+              "text": "2",
+              "textId": 3311419785734,
+              "odds": 122
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 5191,
+          "follows": 5181,
+          "alternativeIds": [],
+          "categoryIds": [1, 13],
+          "subcategoryIds": [],
+          "text": "Who will win the 2nd set?",
+          "textId": 2199023256071,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 284,
+          "tips": [
+            {
+              "id": 519101,
+              "oddsId": 64150033271,
+              "text": "1",
+              "textId": 3302829851143,
+              "odds": 238
+            },
+            {
+              "id": 519103,
+              "oddsId": 64150033271,
+              "text": "2",
+              "textId": 3311419785735,
+              "odds": 153
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 801,
+          "follows": 5191,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "7th game in the 1st set?",
+          "textId": 2199023255632,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 269,
+          "tips": [
+            {
+              "id": 80101,
+              "oddsId": 64149988351,
+              "text": "1",
+              "textId": 3302829850704,
+              "odds": 133
+            },
+            {
+              "id": 80103,
+              "oddsId": 64149988351,
+              "text": "2",
+              "textId": 3311419785296,
+              "odds": 325
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 6711,
+          "follows": 801,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "7. Game over deuce in 1st set",
+          "textId": 2199023256223,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 270,
+          "tips": [
+            {
+              "id": 671101,
+              "oddsId": 64149988361,
+              "text": "YES",
+              "textId": 3302829851295,
+              "odds": 325
+            },
+            {
+              "id": 671103,
+              "oddsId": 64149988361,
+              "text": "NO",
+              "textId": 3311419785887,
+              "odds": 133
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 7301,
+          "follows": 6711,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "7. Game to 0 in 1st set",
+          "textId": 2199023256282,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 275,
+          "tips": [
+            {
+              "id": 730101,
+              "oddsId": 64150032771,
+              "text": "1",
+              "textId": 3302829851354,
+              "odds": 600
+            },
+            {
+              "id": 730103,
+              "oddsId": 64150032771,
+              "text": "2",
+              "textId": 3311419785946,
+              "odds": 2300
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 7891,
+          "follows": 7301,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "7. Game to 15 in 1st set",
+          "textId": 2199023256341,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 287,
+          "tips": [
+            {
+              "id": 789101,
+              "oddsId": 64150033301,
+              "text": "1",
+              "textId": 3302829851413,
+              "odds": 433
+            },
+            {
+              "id": 789103,
+              "oddsId": 64150033301,
+              "text": "2",
+              "textId": 3311419786005,
+              "odds": 1200
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 8481,
+          "follows": 7891,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "7. Game to 30 in 1st set",
+          "textId": 2199023256400,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 277,
+          "tips": [
+            {
+              "id": 848101,
+              "oddsId": 64150032791,
+              "text": "1",
+              "textId": 3302829851472,
+              "odds": 433
+            },
+            {
+              "id": 848103,
+              "oddsId": 64150032791,
+              "text": "2",
+              "textId": 3311419786064,
+              "odds": 850
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9071,
+          "follows": 8481,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "7. Game to 40 in 1st set",
+          "textId": 2199023256459,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 278,
+          "tips": [
+            {
+              "id": 907101,
+              "oddsId": 64150032801,
+              "text": "1",
+              "textId": 3302829851531,
+              "odds": 450
+            },
+            {
+              "id": 907103,
+              "oddsId": 64150032801,
+              "text": "2",
+              "textId": 3311419786123,
+              "odds": 900
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 10791,
+          "follows": 9071,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "1st point in 7th game in 1st set",
+          "textId": 2199023256631,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 271,
+          "tips": [
+            {
+              "id": 1079101,
+              "oddsId": 64149988371,
+              "text": "1",
+              "textId": 3302829851703,
+              "odds": 157
+            },
+            {
+              "id": 1079103,
+              "oddsId": 64149988371,
+              "text": "2",
+              "textId": 3311419786295,
+              "odds": 225
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 10801,
+          "follows": 10791,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "2nd point in 7th game in 1st set",
+          "textId": 2199023256632,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 273,
+          "tips": [
+            {
+              "id": 1080101,
+              "oddsId": 64149988391,
+              "text": "1",
+              "textId": 3302829851704,
+              "odds": 157
+            },
+            {
+              "id": 1080103,
+              "oddsId": 64149988391,
+              "text": "2",
+              "textId": 3311419786296,
+              "odds": 225
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9671,
+          "follows": 10801,
+          "alternativeIds": [],
+          "categoryIds": [10],
+          "subcategoryIds": [],
+          "text": "Tie-break in 1st set",
+          "textId": 2199023256519,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 282,
+          "tips": [
+            {
+              "id": 967101,
+              "oddsId": 64150033251,
+              "text": "YES",
+              "textId": 3302829851591,
+              "odds": 500
+            },
+            {
+              "id": 967103,
+              "oddsId": 64150033251,
+              "text": "NO",
+              "textId": 3311419786183,
+              "odds": 117
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9651,
+          "follows": 9671,
+          "alternativeIds": [],
+          "categoryIds": [13],
+          "subcategoryIds": [],
+          "text": "Set betting 2:0 / 0:2",
+          "textId": 2199023256517,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 279,
+          "tips": [
+            {
+              "id": 965101,
+              "oddsId": 64150033221,
+              "text": "1",
+              "textId": 3302829851589,
+              "odds": 700
+            },
+            {
+              "id": 965103,
+              "oddsId": 64150033221,
+              "text": "2",
+              "textId": 3311419786181,
+              "odds": 183
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9661,
+          "follows": 9651,
+          "alternativeIds": [],
+          "categoryIds": [13],
+          "subcategoryIds": [],
+          "text": "Set betting 2:1 / 1:2",
+          "textId": 2199023256518,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 280,
+          "tips": [
+            {
+              "id": 966101,
+              "oddsId": 64150033231,
+              "text": "1",
+              "textId": 3302829851590,
+              "odds": 500
+            },
+            {
+              "id": 966103,
+              "oddsId": 64150033231,
+              "text": "2",
+              "textId": 3311419786182,
+              "odds": 400
+            }
+          ],
+          "placeholders": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3005 @@
+{
+  "code": 1,
+  "description": "ok",
+  "result": {
+    "betGroupList": [
+      {
+        "betId": 15288,
+        "layoutType": 1,
+        "betDescription": "WINNER (RETIREMENT EXCLUDED)",
+        "oddGroupList": [
+          {
+            "betId": 15288,
+            "oddGroupDescription": "WINNER (RETIREMENT EXCLUDED)",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "alternativeDescription": "WINNER",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 20540,
+                "oddValue": 125,
+                "betId": 15288,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "15288|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|20540|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 20540,
+                "oddValue": 390,
+                "betId": 15288,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "15288|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|20540|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15288",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15289,
+        "layoutType": 3,
+        "betDescription": "SET WINNER (RETIREMENT EXCLUDED)",
+        "oddGroupList": [
+          {
+            "betId": 15289,
+            "oddGroupDescription": "Set 1",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22368,
+                "oddValue": 136,
+                "betId": 15289,
+                "resultCode": 1,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "15289|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22368|1|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22368,
+                "oddValue": 305,
+                "betId": 15289,
+                "resultCode": 2,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "15289|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22368|1|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15289",
+            "teamId": 0
+          },
+          {
+            "betId": 15289,
+            "oddGroupDescription": "Set 2",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22368,
+                "oddValue": 137,
+                "betId": 15289,
+                "resultCode": 1,
+                "additionalInfo": [2, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "15289|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22368|2|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22368,
+                "oddValue": 305,
+                "betId": 15289,
+                "resultCode": 2,
+                "additionalInfo": [2, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "15289|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22368|2|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15289",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15373,
+        "layoutType": 3,
+        "betDescription": "HANDICAP SET",
+        "oddGroupList": [
+          {
+            "betId": 15373,
+            "oddGroupDescription": "(Player 2) -1.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6511,
+                "oddValue": 108,
+                "betId": 15373,
+                "resultCode": 1,
+                "additionalInfo": [-150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "15373|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6511|-150|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6511,
+                "oddValue": 560,
+                "betId": 15373,
+                "resultCode": 2,
+                "additionalInfo": [-150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "15373|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6511|-150|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15373",
+            "teamId": 0
+          },
+          {
+            "betId": 15373,
+            "oddGroupDescription": "(Player 2) + 1.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6511,
+                "oddValue": 175,
+                "betId": 15373,
+                "resultCode": 1,
+                "additionalInfo": [150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "15373|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6511|150|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6511,
+                "oddValue": 189,
+                "betId": 15373,
+                "resultCode": 2,
+                "additionalInfo": [150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "15373|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6511|150|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15373",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 4287,
+        "layoutType": 1,
+        "betDescription": "TOTAL SETS",
+        "oddGroupList": [
+          {
+            "betId": 4287,
+            "oddGroupDescription": "TOTAL SETS",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 4156,
+                "oddValue": 144,
+                "betId": 4287,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2 sets",
+                "oddDescription": "2 sets",
+                "listCode": 397,
+                "dictionaryKeys": "4287|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|4156|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 4156,
+                "oddValue": 236,
+                "betId": 4287,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "3 sets",
+                "oddDescription": "3 sets",
+                "listCode": 397,
+                "dictionaryKeys": "4287|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|4156|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "4287",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 252,
+        "layoutType": 5,
+        "betDescription": "SET BETTING (BEST OF 3)",
+        "oddGroupList": [
+          {
+            "betId": 252,
+            "oddGroupDescription": "SET BETTING (BEST OF 3)",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 51,
+                "oddValue": 173,
+                "betId": 252,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2-0",
+                "oddDescription": "2-0",
+                "listCode": 20,
+                "dictionaryKeys": "252|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|51|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 51,
+                "oddValue": 340,
+                "betId": 252,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2-1",
+                "oddDescription": "2-1",
+                "listCode": 20,
+                "dictionaryKeys": "252|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|51|0|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 51,
+                "oddValue": 740,
+                "betId": 252,
+                "resultCode": 3,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1-2",
+                "oddDescription": "1-2",
+                "listCode": 20,
+                "dictionaryKeys": "252|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|51|0|0|0|0|0|0|3"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 51,
+                "oddValue": 700,
+                "betId": 252,
+                "resultCode": 4,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "0-2",
+                "oddDescription": "0-2",
+                "listCode": 20,
+                "dictionaryKeys": "252|4",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|51|0|0|0|0|0|0|4"
+              }
+            ],
+            "dictionaryKeys": "252",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1234,
+        "layoutType": 1,
+        "betDescription": "CORRECT SCORE 2-0",
+        "oddGroupList": [
+          {
+            "betId": 1234,
+            "oddGroupDescription": "CORRECT SCORE 2-0",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 53,
+                "oddValue": 173,
+                "betId": 1234,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "YES",
+                "oddDescription": "YES",
+                "listCode": 9,
+                "dictionaryKeys": "1234|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|53|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 53,
+                "oddValue": 191,
+                "betId": 1234,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "1234|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|53|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1234",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1236,
+        "layoutType": 1,
+        "betDescription": "CORRECT SCORE 2-1",
+        "oddGroupList": [
+          {
+            "betId": 1236,
+            "oddGroupDescription": "CORRECT SCORE 2-1",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 54,
+                "oddValue": 340,
+                "betId": 1236,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "YES",
+                "oddDescription": "YES",
+                "listCode": 9,
+                "dictionaryKeys": "1236|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|54|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 54,
+                "oddValue": 124,
+                "betId": 1236,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "1236|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|54|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1236",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1238,
+        "layoutType": 1,
+        "betDescription": "CORRECT SCORE 1-2",
+        "oddGroupList": [
+          {
+            "betId": 1238,
+            "oddGroupDescription": "CORRECT SCORE 1-2",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 55,
+                "oddValue": 740,
+                "betId": 1238,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "YES",
+                "oddDescription": "YES",
+                "listCode": 9,
+                "dictionaryKeys": "1238|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|55|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 55,
+                "oddValue": 103,
+                "betId": 1238,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "1238|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|55|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1238",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1240,
+        "layoutType": 1,
+        "betDescription": "CORRECT SCORE 0-2",
+        "oddGroupList": [
+          {
+            "betId": 1240,
+            "oddGroupDescription": "CORRECT SCORE 0-2",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 56,
+                "oddValue": 700,
+                "betId": 1240,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "YES",
+                "oddDescription": "YES",
+                "listCode": 9,
+                "dictionaryKeys": "1240|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|56|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 56,
+                "oddValue": 104,
+                "betId": 1240,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "1240|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|56|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1240",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1448,
+        "layoutType": 3,
+        "betDescription": "HANDICAP GAMES",
+        "oddGroupList": [
+          {
+            "betId": 1448,
+            "oddGroupDescription": "(Player 2) + 2.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 1127,
+                "oddValue": 147,
+                "betId": 1448,
+                "resultCode": 1,
+                "additionalInfo": [250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "1448|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|1127|250|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 1127,
+                "oddValue": 245,
+                "betId": 1448,
+                "resultCode": 2,
+                "additionalInfo": [250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "1448|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|1127|250|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1448",
+            "teamId": 0
+          },
+          {
+            "betId": 1448,
+            "oddGroupDescription": "(Player 2) + 3.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 1127,
+                "oddValue": 179,
+                "betId": 1448,
+                "resultCode": 1,
+                "additionalInfo": [350, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "1448|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|1127|350|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 1127,
+                "oddValue": 188,
+                "betId": 1448,
+                "resultCode": 2,
+                "additionalInfo": [350, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "1448|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|1127|350|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1448",
+            "teamId": 0
+          },
+          {
+            "betId": 1448,
+            "oddGroupDescription": "(Player 2) + 4.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 1127,
+                "oddValue": 250,
+                "betId": 1448,
+                "resultCode": 1,
+                "additionalInfo": [450, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "1448|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|1127|450|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 1127,
+                "oddValue": 145,
+                "betId": 1448,
+                "resultCode": 2,
+                "additionalInfo": [450, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "1448|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|1127|450|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1448",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1524,
+        "layoutType": 3,
+        "betDescription": "O/U GAMES",
+        "oddGroupList": [
+          {
+            "betId": 1524,
+            "oddGroupDescription": "18.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 116,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [1850, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|1850|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 480,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [1850, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|1850|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "19.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 129,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [1950, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|1950|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 340,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [1950, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|1950|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "20.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 145,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [2050, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2050|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 265,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [2050, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2050|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "21.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 158,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [2150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2150|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 229,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [2150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2150|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "22.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 186,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [2250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2250|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 187,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [2250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2250|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "23.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 218,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [2350, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2350|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 164,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [2350, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2350|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "24.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 222,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [2450, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2450|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 162,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [2450, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2450|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "25.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 239,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [2550, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2550|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 153,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [2550, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2550|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          },
+          {
+            "betId": 1524,
+            "oddGroupDescription": "26.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 270,
+                "betId": 1524,
+                "resultCode": 2,
+                "additionalInfo": [2650, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "1524|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2650|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 983,
+                "oddValue": 142,
+                "betId": 1524,
+                "resultCode": 1,
+                "additionalInfo": [2650, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "1524|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|983|2650|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "1524",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 2268,
+        "layoutType": 5,
+        "betDescription": "SET 1 / MATCH - WINNER",
+        "oddGroupList": [
+          {
+            "betId": 2268,
+            "oddGroupDescription": "SET 1 / MATCH - WINNER",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 15151,
+                "oddValue": 142,
+                "betId": 2268,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1/1",
+                "oddDescription": "1/1",
+                "listCode": 1339,
+                "dictionaryKeys": "2268|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|15151|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 15151,
+                "oddValue": 1300,
+                "betId": 2268,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1/2",
+                "oddDescription": "1/2",
+                "listCode": 1339,
+                "dictionaryKeys": "2268|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|15151|0|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 15151,
+                "oddValue": 640,
+                "betId": 2268,
+                "resultCode": 3,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2/1",
+                "oddDescription": "2/1",
+                "listCode": 1339,
+                "dictionaryKeys": "2268|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|15151|0|0|0|0|0|0|3"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 15151,
+                "oddValue": 470,
+                "betId": 2268,
+                "resultCode": 4,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2/2",
+                "oddDescription": "2/2",
+                "listCode": 1339,
+                "dictionaryKeys": "2268|4",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|15151|0|0|0|0|0|0|4"
+              }
+            ],
+            "dictionaryKeys": "2268",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 14730,
+        "layoutType": 3,
+        "betDescription": "WINNER + O/U GAMES",
+        "oddGroupList": [
+          {
+            "betId": 14730,
+            "oddGroupDescription": "22.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 17347,
+                "oddValue": 250,
+                "betId": 14730,
+                "resultCode": 1,
+                "additionalInfo": [2250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1+OVER",
+                "oddDescription": "1+OVER",
+                "listCode": 1625,
+                "dictionaryKeys": "14730|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|17347|2250|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 17347,
+                "oddValue": 211,
+                "betId": 14730,
+                "resultCode": 2,
+                "additionalInfo": [2250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1+UNDER",
+                "oddDescription": "1+UNDER",
+                "listCode": 1625,
+                "dictionaryKeys": "14730|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|17347|2250|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 17347,
+                "oddValue": 560,
+                "betId": 14730,
+                "resultCode": 3,
+                "additionalInfo": [2250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2+OVER",
+                "oddDescription": "2+OVER",
+                "listCode": 1625,
+                "dictionaryKeys": "14730|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|17347|2250|0|0|0|0|0|3"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 17347,
+                "oddValue": 1100,
+                "betId": 14730,
+                "resultCode": 4,
+                "additionalInfo": [2250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2+UNDER",
+                "oddDescription": "2+UNDER",
+                "listCode": 1625,
+                "dictionaryKeys": "14730|4",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|17347|2250|0|0|0|0|0|4"
+              }
+            ],
+            "dictionaryKeys": "14730",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1527,
+        "layoutType": 3,
+        "betDescription": "SET 1 - HANDICAP GAMES",
+        "oddGroupList": [
+          {
+            "betId": 1527,
+            "oddGroupDescription": "(Player 2) -1.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6319,
+                "oddValue": 117,
+                "betId": 1527,
+                "resultCode": 1,
+                "additionalInfo": [-150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "1527|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6319|-150|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6319,
+                "oddValue": 390,
+                "betId": 1527,
+                "resultCode": 2,
+                "additionalInfo": [-150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "1527|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6319|-150|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1527",
+            "teamId": 0
+          },
+          {
+            "betId": 1527,
+            "oddGroupDescription": "(Player 2) + 1.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6319,
+                "oddValue": 167,
+                "betId": 1527,
+                "resultCode": 1,
+                "additionalInfo": [150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "1527|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6319|150|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6319,
+                "oddValue": 196,
+                "betId": 1527,
+                "resultCode": 2,
+                "additionalInfo": [150, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "1527|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6319|150|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1527",
+            "teamId": 0
+          },
+          {
+            "betId": 1527,
+            "oddGroupDescription": "(Player 2) + 2.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6319,
+                "oddValue": 275,
+                "betId": 1527,
+                "resultCode": 1,
+                "additionalInfo": [250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 2,
+                "dictionaryKeys": "1527|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6319|250|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6319,
+                "oddValue": 134,
+                "betId": 1527,
+                "resultCode": 2,
+                "additionalInfo": [250, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 2,
+                "dictionaryKeys": "1527|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6319|250|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1527",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 10546,
+        "layoutType": 3,
+        "betDescription": "SET X - O/U GAMES",
+        "oddGroupList": [
+          {
+            "betId": 10546,
+            "oddGroupDescription": "Set 1: 8.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6513,
+                "oddValue": 113,
+                "betId": 10546,
+                "resultCode": 2,
+                "additionalInfo": [1, 850, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "10546|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6513|1|850|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6513,
+                "oddValue": 440,
+                "betId": 10546,
+                "resultCode": 1,
+                "additionalInfo": [1, 850, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "10546|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6513|1|850|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "10546",
+            "teamId": 0
+          },
+          {
+            "betId": 10546,
+            "oddGroupDescription": "Set 1: 9.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6513,
+                "oddValue": 152,
+                "betId": 10546,
+                "resultCode": 2,
+                "additionalInfo": [1, 950, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "10546|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6513|1|950|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6513,
+                "oddValue": 221,
+                "betId": 10546,
+                "resultCode": 1,
+                "additionalInfo": [1, 950, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "10546|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6513|1|950|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "10546",
+            "teamId": 0
+          },
+          {
+            "betId": 10546,
+            "oddGroupDescription": "Set 1: 10.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6513,
+                "oddValue": 249,
+                "betId": 10546,
+                "resultCode": 2,
+                "additionalInfo": [1, 1050, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Over",
+                "oddDescription": "Over",
+                "listCode": 7,
+                "dictionaryKeys": "10546|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6513|1|1050|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6513,
+                "oddValue": 141,
+                "betId": 10546,
+                "resultCode": 1,
+                "additionalInfo": [1, 1050, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "Under",
+                "oddDescription": "Under",
+                "listCode": 7,
+                "dictionaryKeys": "10546|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6513|1|1050|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "10546",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 13939,
+        "layoutType": 3,
+        "betDescription": "SET X - CORRECT SCORE",
+        "oddGroupList": [
+          {
+            "betId": 13939,
+            "oddGroupDescription": "SET 1",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 7000,
+                "betId": 13939,
+                "resultCode": 1,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "6-0",
+                "oddDescription": "6-0",
+                "listCode": 339,
+                "dictionaryKeys": "13939|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 1400,
+                "betId": 13939,
+                "resultCode": 2,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "6-1",
+                "oddDescription": "6-1",
+                "listCode": 339,
+                "dictionaryKeys": "13939|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 780,
+                "betId": 13939,
+                "resultCode": 3,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "6-2",
+                "oddDescription": "6-2",
+                "listCode": 339,
+                "dictionaryKeys": "13939|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|3"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 400,
+                "betId": 13939,
+                "resultCode": 4,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "6-3",
+                "oddDescription": "6-3",
+                "listCode": 339,
+                "dictionaryKeys": "13939|4",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|4"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 385,
+                "betId": 13939,
+                "resultCode": 5,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "6-4",
+                "oddDescription": "6-4",
+                "listCode": 339,
+                "dictionaryKeys": "13939|5",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|5"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 1100,
+                "betId": 13939,
+                "resultCode": 6,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "7-5",
+                "oddDescription": "7-5",
+                "listCode": 339,
+                "dictionaryKeys": "13939|6",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|6"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 430,
+                "betId": 13939,
+                "resultCode": 7,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "7-6",
+                "oddDescription": "7-6",
+                "listCode": 339,
+                "dictionaryKeys": "13939|7",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|7"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 10100,
+                "betId": 13939,
+                "resultCode": 8,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "0-6",
+                "oddDescription": "0-6",
+                "listCode": 339,
+                "dictionaryKeys": "13939|8",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|8"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 8000,
+                "betId": 13939,
+                "resultCode": 9,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "1-6",
+                "oddDescription": "1-6",
+                "listCode": 339,
+                "dictionaryKeys": "13939|9",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|9"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 3500,
+                "betId": 13939,
+                "resultCode": 10,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "2-6",
+                "oddDescription": "2-6",
+                "listCode": 339,
+                "dictionaryKeys": "13939|10",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|10"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 1000,
+                "betId": 13939,
+                "resultCode": 11,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "3-6",
+                "oddDescription": "3-6",
+                "listCode": 339,
+                "dictionaryKeys": "13939|11",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|11"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 800,
+                "betId": 13939,
+                "resultCode": 12,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "4-6",
+                "oddDescription": "4-6",
+                "listCode": 339,
+                "dictionaryKeys": "13939|12",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|12"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 2500,
+                "betId": 13939,
+                "resultCode": 13,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "5-7",
+                "oddDescription": "5-7",
+                "listCode": 339,
+                "dictionaryKeys": "13939|13",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|13"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 14173,
+                "oddValue": 660,
+                "betId": 13939,
+                "resultCode": 14,
+                "additionalInfo": [1, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "6-7",
+                "oddDescription": "6-7",
+                "listCode": 339,
+                "dictionaryKeys": "13939|14",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|14173|1|0|0|0|0|0|14"
+              }
+            ],
+            "dictionaryKeys": "13939",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1781,
+        "layoutType": 1,
+        "betDescription": "AT LEAST ONE SET 6-0 OR 0-6",
+        "oddGroupList": [
+          {
+            "betId": 1781,
+            "oddGroupDescription": "AT LEAST ONE SET 6-0 OR 0-6",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6323,
+                "oddValue": 960,
+                "betId": 1781,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "YES",
+                "oddDescription": "YES",
+                "listCode": 9,
+                "dictionaryKeys": "1781|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6323|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6323,
+                "oddValue": 101,
+                "betId": 1781,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "1781|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6323|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "1781",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 2339,
+        "layoutType": 1,
+        "betDescription": "GAMES EVEN/ODD",
+        "oddGroupList": [
+          {
+            "betId": 2339,
+            "oddGroupDescription": "GAMES EVEN/ODD",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 3884,
+                "oddValue": 183,
+                "betId": 2339,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "EVEN",
+                "oddDescription": "EVEN",
+                "listCode": 14,
+                "dictionaryKeys": "2339|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|3884|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 3884,
+                "oddValue": 184,
+                "betId": 2339,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "ODD",
+                "oddDescription": "ODD",
+                "listCode": 14,
+                "dictionaryKeys": "2339|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|3884|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "2339",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15369,
+        "layoutType": 1,
+        "betDescription": "PLAYER 1 - TO WIN A SET ",
+        "oddGroupList": [
+          {
+            "betId": 15369,
+            "oddGroupDescription": "PLAYER 1 - TO WIN A SET ",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27558,
+                "oddValue": 109,
+                "betId": 15369,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Yes",
+                "oddDescription": "Yes",
+                "listCode": 9,
+                "dictionaryKeys": "15369|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27558|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27558,
+                "oddValue": 620,
+                "betId": 15369,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "No",
+                "oddDescription": "No",
+                "listCode": 9,
+                "dictionaryKeys": "15369|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27558|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15369",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15368,
+        "layoutType": 1,
+        "betDescription": "PLAYER 2 - TO WIN A SET ",
+        "oddGroupList": [
+          {
+            "betId": 15368,
+            "oddGroupDescription": "PLAYER 2 - TO WIN A SET ",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 24378,
+                "oddValue": 193,
+                "betId": 15368,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": true,
+                "boxTitle": "Yes",
+                "oddDescription": "Yes",
+                "listCode": 9,
+                "dictionaryKeys": "15368|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|24378|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 24378,
+                "oddValue": 178,
+                "betId": 15368,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": true,
+                "boxTitle": "No",
+                "oddDescription": "No",
+                "listCode": 9,
+                "dictionaryKeys": "15368|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|24378|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15368",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 19375,
+        "layoutType": 3,
+        "betDescription": "PLAYER X - O/U GAMES",
+        "oddGroupList": [
+          {
+            "betId": 19375,
+            "oddGroupDescription": "PLAYER 1 : 12.5 GAMES",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 24188,
+                "oddValue": 151,
+                "betId": 19375,
+                "resultCode": 2,
+                "additionalInfo": [1, 1250, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "OVER",
+                "oddDescription": "OVER",
+                "listCode": 7,
+                "dictionaryKeys": "19375|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|24188|1|1250|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 24188,
+                "oddValue": 223,
+                "betId": 19375,
+                "resultCode": 1,
+                "additionalInfo": [1, 1250, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "UNDER",
+                "oddDescription": "UNDER",
+                "listCode": 7,
+                "dictionaryKeys": "19375|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|24188|1|1250|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "19375",
+            "teamId": 0
+          },
+          {
+            "betId": 19375,
+            "oddGroupDescription": "PLAYER 2 : 10.5 GAMES",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 24188,
+                "oddValue": 178,
+                "betId": 19375,
+                "resultCode": 2,
+                "additionalInfo": [2, 1050, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "OVER",
+                "oddDescription": "OVER",
+                "listCode": 7,
+                "dictionaryKeys": "19375|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|24188|2|1050|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 24188,
+                "oddValue": 182,
+                "betId": 19375,
+                "resultCode": 1,
+                "additionalInfo": [2, 1050, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "UNDER",
+                "oddDescription": "UNDER",
+                "listCode": 7,
+                "dictionaryKeys": "19375|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|24188|2|1050|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "19375",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15088,
+        "layoutType": 4,
+        "betDescription": "FIRST BREAK",
+        "oddGroupList": [
+          {
+            "betId": 15088,
+            "oddGroupDescription": "FIRST BREAK",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 15839,
+                "oddValue": 143,
+                "betId": 15088,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 448,
+                "dictionaryKeys": "15088|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|15839|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 15839,
+                "oddValue": 100,
+                "betId": 15088,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "NONE",
+                "oddDescription": "NONE",
+                "listCode": 448,
+                "dictionaryKeys": "15088|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|15839|0|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 15839,
+                "oddValue": 260,
+                "betId": 15088,
+                "resultCode": 3,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 448,
+                "dictionaryKeys": "15088|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|15839|0|0|0|0|0|0|3"
+              }
+            ],
+            "dictionaryKeys": "15088",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 1455,
+        "layoutType": 1,
+        "betDescription": "1X2 - ACES",
+        "oddGroupList": [
+          {
+            "betId": 1455,
+            "oddGroupDescription": "1X2 - ACES",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 5053,
+                "oddValue": 185,
+                "betId": 1455,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 1,
+                "dictionaryKeys": "1455|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|5053|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 5053,
+                "oddValue": 1300,
+                "betId": 1455,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "X",
+                "oddDescription": "X",
+                "listCode": 1,
+                "dictionaryKeys": "1455|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|5053|0|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 5053,
+                "oddValue": 200,
+                "betId": 1455,
+                "resultCode": 3,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 1,
+                "dictionaryKeys": "1455|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|5053|0|0|0|0|0|0|3"
+              }
+            ],
+            "dictionaryKeys": "1455",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 2446,
+        "layoutType": 1,
+        "betDescription": "1X2 - DOUBLE FAULTS",
+        "oddGroupList": [
+          {
+            "betId": 2446,
+            "oddGroupDescription": "1X2 - DOUBLE FAULTS",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 12768,
+                "oddValue": 275,
+                "betId": 2446,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 1,
+                "dictionaryKeys": "2446|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|12768|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 12768,
+                "oddValue": 550,
+                "betId": 2446,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "X",
+                "oddDescription": "X",
+                "listCode": 1,
+                "dictionaryKeys": "2446|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|12768|0|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 12768,
+                "oddValue": 175,
+                "betId": 2446,
+                "resultCode": 3,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 1,
+                "dictionaryKeys": "2446|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|12768|0|0|0|0|0|0|3"
+              }
+            ],
+            "dictionaryKeys": "2446",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15530,
+        "layoutType": 3,
+        "betDescription": "X ACES OR MORE",
+        "oddGroupList": [
+          {
+            "betId": 15530,
+            "oddGroupDescription": "21",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27726,
+                "oddValue": 183,
+                "betId": 15530,
+                "resultCode": 1,
+                "additionalInfo": [21, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "YES",
+                "oddDescription": "YES",
+                "listCode": 9,
+                "dictionaryKeys": "15530|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27726|21|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27726,
+                "oddValue": 183,
+                "betId": 15530,
+                "resultCode": 2,
+                "additionalInfo": [21, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "15530|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27726|21|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15530",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15531,
+        "layoutType": 3,
+        "betDescription": "X DOUBLE FAULTS OR MORE",
+        "oddGroupList": [
+          {
+            "betId": 15531,
+            "oddGroupDescription": "5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27727,
+                "oddValue": 183,
+                "betId": 15531,
+                "resultCode": 1,
+                "additionalInfo": [5, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "YES ",
+                "oddDescription": "YES ",
+                "listCode": 9,
+                "dictionaryKeys": "15531|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27727|5|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27727,
+                "oddValue": 183,
+                "betId": 15531,
+                "resultCode": 2,
+                "additionalInfo": [5, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "15531|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27727|5|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15531",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15570,
+        "layoutType": 3,
+        "betDescription": "AT LEAST X MATCH POINTS IN THE GAME",
+        "oddGroupList": [
+          {
+            "betId": 15570,
+            "oddGroupDescription": "2",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27729,
+                "oddValue": 200,
+                "betId": 15570,
+                "resultCode": 1,
+                "additionalInfo": [2, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "YES ",
+                "oddDescription": "YES ",
+                "listCode": 9,
+                "dictionaryKeys": "15570|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27729|2|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27729,
+                "oddValue": 100,
+                "betId": 15570,
+                "resultCode": 2,
+                "additionalInfo": [2, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "NO",
+                "oddDescription": "NO",
+                "listCode": 9,
+                "dictionaryKeys": "15570|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27729|2|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15570",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15109,
+        "layoutType": 1,
+        "betDescription": "EVEN/ODD ACES",
+        "oddGroupList": [
+          {
+            "betId": 15109,
+            "oddGroupDescription": "EVEN/ODD ACES",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22566,
+                "oddValue": 188,
+                "betId": 15109,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Even",
+                "oddDescription": "Even",
+                "listCode": 14,
+                "dictionaryKeys": "15109|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22566|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22566,
+                "oddValue": 188,
+                "betId": 15109,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Odd",
+                "oddDescription": "Odd",
+                "listCode": 14,
+                "dictionaryKeys": "15109|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22566|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15109",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15108,
+        "layoutType": 1,
+        "betDescription": "EVEN/ODD DOUBLE FAULTS",
+        "oddGroupList": [
+          {
+            "betId": 15108,
+            "oddGroupDescription": "EVEN/ODD DOUBLE FAULTS",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 20172,
+                "oddValue": 188,
+                "betId": 15108,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Even",
+                "oddDescription": "Even",
+                "listCode": 14,
+                "dictionaryKeys": "15108|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|20172|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 20172,
+                "oddValue": 188,
+                "betId": 15108,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Odd",
+                "oddDescription": "Odd",
+                "listCode": 14,
+                "dictionaryKeys": "15108|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|20172|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15108",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15149,
+        "layoutType": 1,
+        "betDescription": "EVEN/ODD MATCH POINTS",
+        "oddGroupList": [
+          {
+            "betId": 15149,
+            "oddGroupDescription": "EVEN/ODD MATCH POINTS",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27473,
+                "oddValue": 265,
+                "betId": 15149,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Even",
+                "oddDescription": "Even",
+                "listCode": 14,
+                "dictionaryKeys": "15149|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27473|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27473,
+                "oddValue": 140,
+                "betId": 15149,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Odd",
+                "oddDescription": "Odd",
+                "listCode": 14,
+                "dictionaryKeys": "15149|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27473|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15149",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15150,
+        "layoutType": 1,
+        "betDescription": "EVEN/ODD BREAK BALLS",
+        "oddGroupList": [
+          {
+            "betId": 15150,
+            "oddGroupDescription": "EVEN/ODD BREAK BALLS",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27474,
+                "oddValue": 188,
+                "betId": 15150,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Even",
+                "oddDescription": "Even",
+                "listCode": 14,
+                "dictionaryKeys": "15150|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27474|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 27474,
+                "oddValue": 188,
+                "betId": 15150,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "Odd",
+                "oddDescription": "Odd",
+                "listCode": 14,
+                "dictionaryKeys": "15150|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|27474|0|0|0|0|0|0|2"
+              }
+            ],
+            "dictionaryKeys": "15150",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 18008,
+        "layoutType": 3,
+        "betDescription": "O/U SET MINUTES",
+        "oddGroupList": [
+          {
+            "betId": 18008,
+            "oddGroupDescription": "SET 1 : 41.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6527,
+                "oddValue": 183,
+                "betId": 18008,
+                "resultCode": 2,
+                "additionalInfo": [1, 4150, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "OVER",
+                "oddDescription": "OVER",
+                "listCode": 7,
+                "dictionaryKeys": "18008|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6527|1|4150|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 6527,
+                "oddValue": 183,
+                "betId": 18008,
+                "resultCode": 1,
+                "additionalInfo": [1, 4150, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "UNDER",
+                "oddDescription": "UNDER",
+                "listCode": 7,
+                "dictionaryKeys": "18008|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|6527|1|4150|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "18008",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 15428,
+        "layoutType": 3,
+        "betDescription": "O/U MATCH MINUTES",
+        "oddGroupList": [
+          {
+            "betId": 15428,
+            "oddGroupDescription": "100.5",
+            "dictionaryClassOddGroupDescription": "java.lang.Void",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22263,
+                "oddValue": 183,
+                "betId": 15428,
+                "resultCode": 2,
+                "additionalInfo": [10050, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "OVER",
+                "oddDescription": "OVER",
+                "listCode": 7,
+                "dictionaryKeys": "15428|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22263|10050|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 22263,
+                "oddValue": 183,
+                "betId": 15428,
+                "resultCode": 1,
+                "additionalInfo": [10050, 0, 0, 0, 0, 0],
+                "addInfo": true,
+                "multiBet": false,
+                "boxTitle": "UNDER",
+                "oddDescription": "UNDER",
+                "listCode": 7,
+                "dictionaryKeys": "15428|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|22263|10050|0|0|0|0|0|1"
+              }
+            ],
+            "dictionaryKeys": "15428",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 19288,
+        "layoutType": 4,
+        "betDescription": "1X2 - WIN % 1st SERVE",
+        "oddGroupList": [
+          {
+            "betId": 19288,
+            "oddGroupDescription": "1X2 - WIN % 1st SERVE",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 29895,
+                "oddValue": 140,
+                "betId": 19288,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 1,
+                "dictionaryKeys": "19288|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|29895|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 29895,
+                "oddValue": 1100,
+                "betId": 19288,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "X",
+                "oddDescription": "X",
+                "listCode": 1,
+                "dictionaryKeys": "19288|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|29895|0|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 29895,
+                "oddValue": 300,
+                "betId": 19288,
+                "resultCode": 3,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 1,
+                "dictionaryKeys": "19288|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|29895|0|0|0|0|0|0|3"
+              }
+            ],
+            "dictionaryKeys": "19288",
+            "teamId": 0
+          }
+        ]
+      },
+      {
+        "betId": 19289,
+        "layoutType": 4,
+        "betDescription": "1X2 - WIN % 2nd SERVE",
+        "oddGroupList": [
+          {
+            "betId": 19289,
+            "oddGroupDescription": "1X2 - WIN % 2nd SERVE",
+            "dictionaryClassOddGroupDescription": "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+            "oddList": [
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 29896,
+                "oddValue": 125,
+                "betId": 19289,
+                "resultCode": 1,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "1",
+                "oddDescription": "1",
+                "listCode": 1,
+                "dictionaryKeys": "19289|1",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|29896|0|0|0|0|0|0|1"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 29896,
+                "oddValue": 1300,
+                "betId": 19289,
+                "resultCode": 2,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "X",
+                "oddDescription": "X",
+                "listCode": 1,
+                "dictionaryKeys": "19289|2",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|29896|0|0|0|0|0|0|2"
+              },
+              {
+                "programCode": 35057,
+                "eventCode": 8072,
+                "betCode": 29896,
+                "oddValue": 400,
+                "betId": 19289,
+                "resultCode": 3,
+                "additionalInfo": [0, 0, 0, 0, 0, 0],
+                "addInfo": false,
+                "multiBet": false,
+                "boxTitle": "2",
+                "oddDescription": "2",
+                "listCode": 1,
+                "dictionaryKeys": "19289|3",
+                "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+                "oddId": "35057|8072|29896|0|0|0|0|0|0|3"
+              }
+            ],
+            "dictionaryKeys": "19289",
+            "teamId": 0
+          }
+        ]
+      }
+    ],
+    "scoreboardInfo": {"providerScoreBoardId": 1, "scoreBoardId": 57406043},
+    "eventInfo": {
+      "disciplineCode": 3,
+      "meetingCode": 165,
+      "programCode": 35057,
+      "eventCode": 8072,
+      "countryCode": "1116",
+      "disciplineDescription": "TENNIS",
+      "meetingDescription": "ATP Montpellier",
+      "eventDescription": "Rublev, Andrey - Kovacevic, Aleksandar",
+      "countryDescription": "ATP / WTA",
+      "countryTrileteral": "ATP",
+      "eventData": 1738426200000,
+      "aliasUrl": "rublev-andrey-kovacevic-aleksandar-202502011710",
+      "rapid": false,
+      "promo": false,
+      "streaming": false,
+      "programBetradar": true,
+      "scoreboard": false,
+      "live": false,
+      "betsNumber": 52,
+      "programBetradarInfo": {"matchId": 57406043},
+      "legaturaAAMS": 0,
+      "scoreType": 0,
+      "serving": 0,
+      "servingTeam": {},
+      "teamHome": {"description": "Rublev, Andrey"},
+      "teamAway": {"description": "Kovacevic, Aleksandar"}
+    },
+    "groupData": {
+      "groupList": [
+        {
+          "groupId": 761,
+          "title": "Popular",
+          "aliasUrl": "piu_giocate",
+          "groupType": 0,
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+        },
+        {
+          "groupId": 53,
+          "title": "Set",
+          "aliasUrl": "set",
+          "groupType": 0,
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+        },
+        {
+          "groupId": 50,
+          "title": "GAMES",
+          "aliasUrl": "Games",
+          "groupType": 0,
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+        },
+        {
+          "groupId": 1302,
+          "title": "PLAYERS",
+          "aliasUrl": "Players",
+          "groupType": 0,
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+        },
+        {
+          "groupId": 1301,
+          "title": "Specials",
+          "aliasUrl": "Specials",
+          "groupType": 0,
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+        },
+        {
+          "groupId": -1,
+          "title": "ALL",
+          "aliasUrl": "tutte",
+          "groupType": 0,
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+        }
+      ]
+    },
+    "breadCrumbInfo": {
+      "navigationPathData": [
+        {
+          "code": "3",
+          "aliasUrl": "tennis",
+          "description": "TENNIS",
+          "iconCode": "3",
+          "itemType": "DISCIPLINE",
+          "dictionaryKeys": "3",
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.DisciplineVO",
+          "teamId": 0,
+          "teamName": null
+        },
+        {
+          "code": "1116",
+          "aliasUrl": "atp-47-wta",
+          "description": "ATP / WTA",
+          "iconCode": "1116",
+          "itemType": "COUNTRY",
+          "dictionaryKeys": "1116",
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.CountryVO",
+          "teamId": 0,
+          "teamName": null
+        },
+        {
+          "code": "165",
+          "aliasUrl": "fr-montpellier",
+          "description": "ATP Montpellier",
+          "iconCode": "1116",
+          "itemType": "MEETING",
+          "dictionaryKeys": "3|165",
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.anag.MeetingVO",
+          "teamId": 0,
+          "teamName": null
+        },
+        {
+          "code": "8072",
+          "aliasUrl": "rublev-andrey-kovacevic-aleksandar-202502011710",
+          "description": "Rublev, Andrey - Kovacevic, Aleksandar",
+          "iconCode": "1116",
+          "itemType": "EVENT",
+          "dictionaryKeys": "35057|8072",
+          "dictionaryClass": "it.eurobet.sport.schedule.model.variation.vo.bet.EventVO",
+          "teamId": 0,
+          "teamName": null
+        }
+      ],
+      "fullUrl": "/tennis/fr-montpellier/rublev-andrey-kovacevic-aleksandar-202502011710"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+api:
+  url: https://www.ladbrokes.be/
+  timeout: 20
+  live:
+    events_url: live-homepage-service/sport-schedule/services/live-homepage/live
+    odds_url: live-detail-service/sport-schedule/services/event
+    events_interval: 5
+    odds_interval: 2
+  prematch:
+    events_url: detail-service/sport-schedule/services/discipline/
+    odds_url: detail-service/sport-schedule/services/event
+    events_interval: 41
+    odds_interval: 20
+
+  proxy: socks5://rabcheniukm:NKN3g3yWJH@45.39.206.154:49155
+
+
+  sport:
+    football: true
+    tennis: true
+    basketball: false
+    volleyball: false
+    hockey: false

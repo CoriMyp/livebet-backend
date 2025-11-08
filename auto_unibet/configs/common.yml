@@ -1,0 +1,24 @@
+stake: 50
+
+outcome_storage:
+  roi_positive: 3
+  positive_delay: 20
+  clear_interval: 600
+  data_timeout: 7200
+
+token_refresh:
+  cookies_interval: 10 # minutes
+  token_interval: 120 # minutes
+
+api_unibet:
+  timeout: 30
+  blocked_time: 3 # minutes
+
+  api_url: https://cf-mt-auth-api.kambicdn.com/player/api/v2019/ubbe/coupon.json
+  token_url: https://nl.unibetsports.be/kambi-rest-api/gameLauncher2.json
+  login_url: https://cf-mt-auth-api.kambicdn.com/player/api/v2019/ubbe/punter/login.json
+  sports_url: https://nl.unibetsports.be
+
+  # Ladbrokes - Netherland
+  proxy:
+  token: ""

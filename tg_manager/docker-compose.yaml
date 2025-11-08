@@ -1,0 +1,24 @@
+services:
+  tg_manager:
+    container_name: tg_manager
+    build:
+      context: ../
+      dockerfile: ./tg_manager/Dockerfile
+    restart: always
+    healthcheck:
+      test: ["CMD", "python", "main.py", "--healthcheck"]
+      interval: 10s
+      timeout: 2s
+      retries: 3
+      start_period: 5s
+    ports:
+      - "7020:7020"
+    volumes:
+      - /projects/manager_logs:/app/logs
+      - /projects/statistic_file:/app/statistic_file
+    networks:
+      - livebets
+
+networks:
+  livebets:
+    external: true

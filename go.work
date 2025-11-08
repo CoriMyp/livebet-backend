@@ -1,0 +1,26 @@
+go 1.23.3
+
+use (
+	./analyzer
+	./auto_matcher
+	./auto_unibet
+	./calculator
+	./parse_betcenter
+	./parse_fonbet
+	./parse_ladbrokes
+	./parse_lobbet
+	./parse_maxbet
+	./parse_pinnacle
+	./parse_pinnacle_our
+	./parse_pinnacle888
+	./parse_sansabet
+	./parse_sbbet
+	./parse_serge
+	./parse_starcasino
+	./parse_unibet
+	./results
+	./runner
+	./shared
+	./tg_livebot
+	./tg_testbot
+)

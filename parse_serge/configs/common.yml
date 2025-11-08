@@ -1,0 +1,20 @@
+pin:
+  url: http://65.109.115.96:5556/
+  events_url: fixtures
+  odds_url: odds
+  username:
+  token: 'VCBSIHBpbm5hY2xldHJhbnNsYXRvcgo='
+  timeout: 4
+  live:
+    events_interval: 5
+    odds_interval: 2
+  prematch:
+    events_interval: 40
+    odds_interval: 15
+
+  sport:
+    football: true
+    tennis: true
+    basketball: true
+
+  parse_live: true

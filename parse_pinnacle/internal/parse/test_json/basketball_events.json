@@ -1,0 +1,27 @@
+{
+  "sportId": 4,
+  "last": 587886183,
+  "league": [
+    {
+      "id": 216368,
+      "name": "Luxembourg - Nationale 1",
+      "events": [
+        {
+          "id": 1606607302,
+          "starts": "2025-03-26T19:00:00Z",
+          "home": "Bertrange",
+          "away": "Amicale Steesel",
+          "rotNum": "77",
+          "liveStatus": 1,
+          "status": "O",
+          "parlayRestriction": 1,
+          "parentId": 1606371514,
+          "altTeaser": false,
+          "resultingUnit": "Regular",
+          "version": 587886090,
+          "sameEventParlayPeriodsEnabled": []
+        }
+      ]
+    }
+  ]
+}

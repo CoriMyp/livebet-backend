@@ -1,0 +1,33 @@
+auto_matcher:
+  interval_matching_leagues: 240
+  interval_matching_teams: 180
+
+analyzer_api:
+  url: http://localhost:7005/
+  timeout: 10
+  match_data_url: online-match-data
+
+analyzer_pre_api:
+  url: http://localhost:7006/
+  timeout: 35
+  match_data_url: online-match-data
+
+ai_matcher:
+  api_key:
+  live_interval: 2400
+  prematch_interval: 14400
+  claude:
+    model: claude-3-7-sonnet-20250219
+    max_tokens: 10000
+    messages:
+      system_leagues_msg: "Проанализируй список лиг из двух букмекеров и найди точные пары одинаковых лиг. Соединяй только те лиги, в которых уверен на 100%. Если есть малейшие сомнения (например, различия в названиях, таких как 'Италия Серия С' и 'Италия Серия С группа А') пара есть, т.к. лиги могут быть в связи один ко многим. Ошибки недопустимы. На выходе предоставь список пар в формате JSON (без лишнего текста!), где каждая пара содержит ID лиг из обоих букмекеров. Пример вывода:[{\"BK1_league_id\": 0,\"BK2_league_id\": 1}] Учитывай, что связь может быть 'один ко многим' или 'многие ко многим', но только при полной уверенности в совпадении"
+      system_teams_msg: "Проанализируй пары названий команд из двух букмекеров в формате 'Название лиги | Название команды'. Найди точные совпадения команд, учитывая как название команды, так и контекст лиги. Имей ввиду, что Bangkok Utd и Bangkok Fc это разные команды! Это реальный пример, но ты можешь использовать свои знания, если уверен в них, Utd значит united, fc - football club, бывает еще sc, тоже самое что fc. Соединяй только те команды, в которых уверен на 100%. Если есть малейшие сомнения (например, различия в названиях команд или лиг), не создавай пару. Ошибки недопустимы. На выходе предоставь список пар в формате JSON (без лишнего текста!), где каждая пара содержит ID команд из обоих букмекеров. Пример вывода: [{\"BK1_team_id\": 0,\"BK2_team_id\": 1}] Учитывай, что связь должна быть точной и основанной на полном совпадении контекста (лига + команда)"
+      betcenter_msg: "betcenter message"
+      fonbet_msg: "fonbet message"
+      ladbrokes_msg: "ladbrokes message"
+      lobbet_msg: "lobbet message"
+      maxbet_msg: "maxbet message"
+      sansabet_msg: "sansabet message"
+      sbbet_msg: "sbbet message"
+      starcasino_msg: "starcasino message"
+      unibet_msg: "unibet message"

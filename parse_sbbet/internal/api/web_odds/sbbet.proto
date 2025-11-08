@@ -1,0 +1,119 @@
+syntax = "proto3";
+
+package web_odds;
+
+option go_package = "web_odds.v1;web_odds";
+
+service WebOddsService {
+  rpc GetMissingCompetition (CompetitionId) returns (CompetitionMessage);
+}
+
+message CompetitionId {
+  int32 id = 1; // Поле id с тегом 1
+}
+
+message CompetitionMessage {
+  Competition competition = 1001; // Поле competition с тегом 1001
+  Sport sport = 1002;             // Поле sport с тегом 1002
+  //  Error error = 2002;                   // Поле error с тегом 2002
+}
+
+message Competition {
+  int32 id = 1;
+  string name = 2;
+  string short_name = 3;
+  int32 competition_order = 4;
+  int32 location_order = 333;
+}
+
+message Sport {
+  int32 id = 1;
+  string name = 2;
+  Location location = 3;
+}
+
+message Location {
+  int32 id = 1;
+  string name = 2;
+  Competition competition = 3;
+  string short_name = 444;
+}
+
+message Stream {
+  SportEvent live_events = 1;
+  SportEvent prematch_events = 2;
+  TimeStamp ts3 = 3;
+  TimeStamp ts4 = 4;
+  TimeStamp ts5 = 5;
+}
+
+message SportEvent {
+  repeated Event events = 17;
+}
+
+message Event {
+  string uid = 1;
+  string event_name = 2;
+  int32 league_id = 3;
+  string league_name = 25; // dummy field
+  int32 location_id = 4;
+  int32 sport_id = 5;
+  repeated Odd odds = 6;
+  TimeStamp timestamp = 7;  // Временная метка
+  bool is_disabled = 8;
+  Result result = 9;
+  string code = 10;
+  string t = 11;
+  int32 f14 = 14;
+  int32 id = 15;
+  string period = 16;
+  string b_id = 17;
+  string str19 = 19;
+}
+
+message Result {
+  Phase match_phase = 213;
+  Goals Goals = 214;
+  string r215 = 215;
+  string result_json = 216;
+  string json2 = 217;
+  string json3 = 218;
+  string json4 = 219;
+  string json5 = 220;
+
+}
+
+message Phase {
+  string name = 200;
+  string status = 201;
+  MatchTime match_time = 204;
+}
+
+message MatchTime {
+  string minutes = 202;
+  string seconds = 203;
+}
+
+message Goals {
+  string games = 205;
+  string goal2 = 206;
+  string goal3 = 207;
+  string goal4 = 208;
+  string points = 209;
+  string sets = 210;
+}
+
+message Odd {
+  int32 id = 1;
+  int32 value = 2;
+  int32 bet_id = 3;
+  int32 line = 4;
+  int32 t = 5;
+  string result = 6;
+  int32 u = 7;
+  int32 s = 8;
+}
+
+message TimeStamp {
+  int64 time_stamp = 1;
+}

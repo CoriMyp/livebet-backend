@@ -1,0 +1,101 @@
+{
+  "sportId": 33,
+  "last": 581890814,
+  "league": [
+    {
+      "id": 3059,
+      "name": "ATP Dubai - QF",
+      "events": [
+        {
+          "id": 1605239691,
+          "starts": "2025-02-27T06:00:00Z",
+          "home": "Daniil Medvedev (Games)",
+          "away": "Tallon Griekspoor (Games)",
+          "rotNum": "8053",
+          "liveStatus": 1,
+          "status": "H",
+          "parlayRestriction": 1,
+          "parentId": 1605232608,
+          "altTeaser": false,
+          "resultingUnit": "Games",
+          "version": 581742606,
+          "sameEventParlayPeriodsEnabled": []
+        },
+        {
+          "id": 1605239690,
+          "starts": "2025-02-27T06:00:00Z",
+          "home": "Daniil Medvedev",
+          "away": "Tallon Griekspoor",
+          "rotNum": "8053",
+          "liveStatus": 1,
+          "status": "H",
+          "parlayRestriction": 1,
+          "parentId": 1605232608,
+          "altTeaser": false,
+          "resultingUnit": "Sets",
+          "version": 581742600,
+          "sameEventParlayPeriodsEnabled": []
+        },
+        {
+          "id": 1605286323,
+          "starts": "2025-02-27T15:30:00Z",
+          "home": "Daniil Medvedev (Sets)",
+          "away": "Tallon Griekspoor (Sets)",
+          "rotNum": "8053",
+          "liveStatus": 1,
+          "status": "H",
+          "parlayRestriction": 1,
+          "parentId": 1605232608,
+          "altTeaser": false,
+          "resultingUnit": "Sets",
+          "version": 581889752,
+          "sameEventParlayPeriodsEnabled": []
+        },
+        {
+          "id": 1605286324,
+          "starts": "2025-02-27T15:30:00Z",
+          "home": "Daniil Medvedev (Games)",
+          "away": "Tallon Griekspoor (Games)",
+          "rotNum": "8053",
+          "liveStatus": 1,
+          "status": "H",
+          "parlayRestriction": 1,
+          "parentId": 1605232608,
+          "altTeaser": false,
+          "resultingUnit": "Games",
+          "version": 581889753,
+          "sameEventParlayPeriodsEnabled": []
+        },
+        {
+          "id": 1605232608,
+          "starts": "2025-02-27T15:21:43.43Z",
+          "home": "Daniil Medvedev",
+          "away": "Tallon Griekspoor",
+          "rotNum": "8053",
+          "liveStatus": 2,
+          "status": "O",
+          "parlayRestriction": 2,
+          "altTeaser": false,
+          "resultingUnit": "Sets",
+          "version": 581890781,
+          "sameEventParlayPeriodsEnabled": []
+        },
+        {
+          "id": 1605233498,
+          "starts": "2025-02-27T15:21:43.43Z",
+          "home": "Daniil Medvedev (Games)",
+          "away": "Tallon Griekspoor (Games)",
+          "rotNum": "8053",
+          "liveStatus": 2,
+          "status": "O",
+          "parlayRestriction": 2,
+          "parentId": 1605232608,
+          "altTeaser": false,
+          "resultingUnit": "Games",
+          "version": 581890783,
+          "sameEventParlayPeriodsEnabled": []
+        }
+      ]
+    }
+  ]
+}

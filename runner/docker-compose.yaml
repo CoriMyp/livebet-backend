@@ -1,0 +1,390 @@
+services:
+  parse_pinnacle:
+    container_name: parse_pinnacle
+    entrypoint: /parse_pinnacle
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_pinnacle
+    restart: always
+    ports:
+      - "9000:9000"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_0_REPLICAS}
+    env_file:
+      - ../parse_pinnacle/.env
+    networks:
+      - livebets
+
+  parse_lobbet:
+    container_name: parse_lobbet
+    entrypoint: /parse_lobbet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_lobbet
+    restart: always
+    ports:
+      - "9001:9001"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_1_REPLICAS}
+    env_file:
+      - ../parse_lobbet/.env
+    networks:
+      - livebets
+
+  parse_ladbrokes:
+    container_name: parse_ladbrokes
+    entrypoint: /parse_ladbrokes
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_ladbrokes
+    restart: always
+    ports:
+      - "9002:9002"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_2_REPLICAS}
+    env_file:
+      - ../parse_ladbrokes/.env
+    networks:
+      - livebets
+
+  parse_sansabet:
+    container_name: parse_sansabet
+    entrypoint: /parse_sansabet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_sansabet
+    restart: always
+    ports:
+      - "9003:9003"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_3_REPLICAS}
+    env_file:
+      - ../parse_sansabet/.env
+    networks:
+      - livebets
+
+  parse_betcenter:
+    container_name: parse_betcenter
+    entrypoint: /parse_betcenter
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_betcenter
+    restart: always
+#    healthcheck:
+#      test: [ "CMD", "/application", "--healthcheck" ]
+#      interval: 10s
+#      timeout: 2s
+#      retries: 3
+#      start_period: 5s
+    ports:
+      - "9004:9004"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_4_REPLICAS}
+    env_file:
+      - ../parse_betcenter/.env
+    networks:
+      - livebets
+
+  parse_starcasino:
+    container_name: parse_starcasino
+    entrypoint: /parse_starcasino
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_starcasino
+    restart: always
+    ports:
+      - "9005:9005"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_5_REPLICAS}
+    env_file:
+      - ../parse_starcasino/.env
+    networks:
+      - livebets
+
+  parse_unibet:
+    container_name: parse_unibet
+    entrypoint: /parse_unibet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_unibet
+    restart: always
+    ports:
+      - "9006:9006"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_6_REPLICAS}
+    env_file:
+      - ../parse_unibet/.env
+    networks:
+      - livebets
+
+  parse_fonbet:
+    container_name: parse_fonbet
+    entrypoint: /parse_fonbet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_fonbet
+    restart: always
+    ports:
+      - "9007:9007"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_7_REPLICAS}
+    env_file:
+      - ../parse_fonbet/.env
+    networks:
+      - livebets
+
+  parse_sbbet:
+    container_name: parse_sbbet
+    entrypoint: /parse_sbbet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_sbbet
+    restart: always
+    ports:
+      - "9008:9008"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_8_REPLICAS}
+    env_file:
+      - ../parse_sbbet/.env
+    networks:
+      - livebets
+
+  parse_maxbet:
+    container_name: parse_maxbet
+    entrypoint: /parse_maxbet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_maxbet
+    restart: always
+    ports:
+      - "9009:9009"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_9_REPLICAS}
+    env_file:
+      - ../parse_maxbet/.env
+    networks:
+      - livebets
+
+  parse_pinnacle_our:
+    container_name: parse_pinnacle_our
+    entrypoint: /parse_pinnacle_our
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_pinnacle_our
+    restart: always
+    ports:
+      - "9010:9010"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_10_REPLICAS}
+    env_file:
+      - ../parse_pinnacle_our/.env
+    networks:
+      - livebets
+
+  parse_serge:
+    container_name: parse_serge
+    entrypoint: /parse_serge
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_serge
+    restart: always
+    ports:
+      - "9011:9011"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_11_REPLICAS}
+    env_file:
+      - ../parse_serge/.env
+    networks:
+      - livebets
+
+  parse_pinnacle888:
+    container_name: parse_pinnacle888
+    entrypoint: /parse_pinnacle888
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_pinnacle888
+    restart: always
+    ports:
+      - "9012:9012"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_12_REPLICAS}
+    env_file:
+      - ../parse_pinnacle888/.env
+    networks:
+      - livebets
+
+  prematch_parse_pinnacle:
+    container_name: prematch_parse_pinnacle
+    entrypoint: /parse_pinnacle
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_pinnacle
+    restart: always
+    ports:
+      - "9100:9100"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_100_REPLICAS}
+    env_file:
+      - ../parse_pinnacle/.env.prematch
+    networks:
+      - livebets
+
+  prematch_parse_lobbet:
+    container_name: prematch_parse_lobbet
+    entrypoint: /parse_lobbet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_lobbet
+    restart: always
+    ports:
+      - "9101:9101"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_101_REPLICAS}
+    env_file:
+      - ../parse_lobbet/.env.prematch
+    networks:
+      - livebets
+
+  prematch_parse_ladbrokes:
+    container_name: prematch_parse_ladbrokes
+    entrypoint: /parse_ladbrokes
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_ladbrokes
+    restart: always
+    ports:
+      - "9102:9102"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_102_REPLICAS}
+    env_file:
+      - ../parse_ladbrokes/.env.prematch
+    networks:
+      - livebets
+
+  prematch_parse_starcasino:
+    container_name: prematch_parse_starcasino
+    entrypoint: /parse_starcasino
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_starcasino
+    restart: always
+    ports:
+      - "9105:9105"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_105_REPLICAS}
+    env_file:
+      - ../parse_starcasino/.env.prematch
+    networks:
+      - livebets
+
+  prematch_parse_sbbet:
+    container_name: prematch_parse_sbbet
+    entrypoint: /parse_sbbet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_sbbet
+    restart: always
+    ports:
+      - "9108:9108"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_108_REPLICAS}
+    env_file:
+      - ../parse_sbbet/.env.prematch
+    networks:
+      - livebets
+
+  prematch_parse_maxbet:
+    container_name: prematch_parse_maxbet
+    entrypoint: /parse_maxbet
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_maxbet
+    restart: always
+    ports:
+      - "9109:9109"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_109_REPLICAS}
+    env_file:
+      - ../parse_maxbet/.env.prematch
+    networks:
+      - livebets
+
+  prematch_parse_serge:
+    container_name: prematch_parse_serge
+    entrypoint: /parse_serge
+    build:
+      context: ../
+      dockerfile: ./shared/Dockerfile
+      args:
+        code_dir: parse_serge
+    restart: always
+    ports:
+      - "9011:9111"
+    deploy:
+      mode: replicated
+      replicas: ${BOOKMAKER_111_REPLICAS}
+    env_file:
+      - ../parse_serge/.env.prematch
+    networks:
+      - livebets
+
+networks:
+  livebets:
+    name: livebets

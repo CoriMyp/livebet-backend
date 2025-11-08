@@ -1,0 +1,72 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16.6
+    container_name: postgres_livebets
+    restart: always
+    shm_size: 1GB
+    healthcheck:
+      #test: ["CMD-SHELL", "pg_isready -U matchingTeams -d matchingTeams"]
+      test: [
+        "CMD-SHELL",
+        "psql -U matchingTeams -d matchingTeams -c \"SELECT l.sport_name FROM analyzer.leagues l GROUP BY l.sport_name LIMIT 1;\" | grep -q '[a-zA-Z]'"
+      ]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    sysctls:
+      # kernel.sem: "500 512000 64 1024"
+      # net.core.somaxconn: "4096"
+      kernel.shmall: 1073741824
+      kernel.shmmax: 68719476736
+    ulimits:
+      memlock: # Снимаем ограничения по locked memory
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 8G
+        reservations:
+          cpus: '2'
+          memory: 6G
+    environment:
+      POSTGRES_USER:
+      POSTGRES_PASSWORD:
+      POSTGRES_DB:
+      # Отключаем OOM Killer для Postgres (альтернатива swappiness=0)
+      PG_OOM_ADJUST_FILE: /proc/self/oom_score_adj
+      PG_OOM_ADJUST_VALUE: "-1000"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - postgres-backups:/backups
+      - ./postgresql.conf:/var/lib/postgresql/data/postgresql.conf
+    ports:
+      - "127.0.0.1:54602:5432"
+    networks:
+      - livebets
+
+  redis:
+    container_name: redis_livebets
+    image: "redis:7.4.1"
+    # ports:
+    #  - 63317:6379
+    restart: always
+    environment:
+      REDIS_PASSWORD:
+    networks:
+      - livebets
+
+volumes:
+  postgres_data:
+  postgres-backups:
+
+networks:
+  livebets:
+    name: livebets

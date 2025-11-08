@@ -1,0 +1,9 @@
+telegram_bot:
+  debug: false
+
+groups_by_bookmaker:
+  lobbet: 
+  ladbrokes: 
+  ladbrokes2: 
+  unibet: 
+  starcasino: 

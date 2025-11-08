@@ -1,0 +1,13 @@
+api:
+  url: https://oddsservice.betcenter.be/
+  timeout: 10
+  matches_url: odds/getGames/9
+  interval: 2
+  proxy:
+
+  sport:
+    football: true
+    tennis: false
+    basketball: false
+    volleyball: false
+    hockey: false

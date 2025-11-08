@@ -1,0 +1,404 @@
+{
+  "code" : 1,
+  "description" : "ok",
+  "result" : {
+    "betGroupList" : [ {
+      "betId" : 15288,
+      "layoutType" : 1,
+      "betDescription" : "WINNER (RETIREMENT EXCLUDED)",
+      "oddGroupList" : [ {
+        "betId" : 15288,
+        "oddGroupDescription" : "WINNER (RETIREMENT EXCLUDED) ",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "{0} ",
+        "additionalDescription" : "",
+        "alternativeDescription" : "WINNER",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 20540,
+          "oddValue" : 170,
+          "betId" : 15288,
+          "resultCode" : 1,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "15288|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|20540|0|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 20540,
+          "oddValue" : 185,
+          "betId" : 15288,
+          "resultCode" : 2,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "15288|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|20540|0|0|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "15288"
+      } ]
+    }, {
+      "betId" : 15289,
+      "layoutType" : 3,
+      "betDescription" : "SET WINNER (RETIREMENT EXCLUDED)",
+      "oddGroupList" : [ {
+        "betId" : 15289,
+        "oddGroupDescription" : "Set 1",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "Set 1",
+        "additionalDescription" : "Set 1",
+        "alternativeDescription" : "SET WINNER",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 22368,
+          "oddValue" : 340,
+          "betId" : 15289,
+          "resultCode" : 1,
+          "additionalInfo" : [ 1, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|22368|1|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 22368,
+          "oddValue" : 124,
+          "betId" : 15289,
+          "resultCode" : 2,
+          "additionalInfo" : [ 1, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|22368|1|0|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "15289"
+      }, {
+        "betId" : 15289,
+        "oddGroupDescription" : "Set 2",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "Set 2",
+        "additionalDescription" : "Set 2",
+        "alternativeDescription" : "SET WINNER",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 22368,
+          "oddValue" : 155,
+          "betId" : 15289,
+          "resultCode" : 1,
+          "additionalInfo" : [ 2, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|22368|2|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 22368,
+          "oddValue" : 220,
+          "betId" : 15289,
+          "resultCode" : 2,
+          "additionalInfo" : [ 2, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|22368|2|0|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "15289"
+      } ]
+    }, {
+      "betId" : 4628,
+      "layoutType" : 3,
+      "betDescription" : "GAME BETTING",
+      "oddGroupList" : [ {
+        "betId" : 4628,
+        "oddGroupDescription" : "S1 Game 7",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "S1 Game 7",
+        "additionalDescription" : "S1 Game 7",
+        "alternativeDescription" : "Game H/H",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 13465,
+          "oddValue" : 126,
+          "betId" : 4628,
+          "resultCode" : 1,
+          "additionalInfo" : [ 1, 7, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|13465|1|7|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 13465,
+          "oddValue" : 290,
+          "betId" : 4628,
+          "resultCode" : 2,
+          "additionalInfo" : [ 1, 7, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|13465|1|7|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "4628"
+      }, {
+        "betId" : 4628,
+        "oddGroupDescription" : "S1 Game 8",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "S1 Game 8",
+        "additionalDescription" : "S1 Game 8",
+        "alternativeDescription" : "Game H/H",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 13465,
+          "oddValue" : 240,
+          "betId" : 4628,
+          "resultCode" : 1,
+          "additionalInfo" : [ 1, 8, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|13465|1|8|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 13465,
+          "oddValue" : 139,
+          "betId" : 4628,
+          "resultCode" : 2,
+          "additionalInfo" : [ 1, 8, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|13465|1|8|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "4628"
+      } ]
+    }, {
+      "betId" : 252,
+      "layoutType" : 5,
+      "betDescription" : "SET BETTING (BEST OF 3)",
+      "oddGroupList" : [ {
+        "betId" : 252,
+        "oddGroupDescription" : "SET BETTING (BEST OF 3)",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 51,
+          "oddValue" : 430,
+          "betId" : 252,
+          "resultCode" : 1,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "2-0",
+          "oddDescription" : "2-0",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|51|0|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 51,
+          "oddValue" : 255,
+          "betId" : 252,
+          "resultCode" : 2,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "2-1",
+          "oddDescription" : "2-1",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|51|0|0|0|0|0|0|2"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 51,
+          "oddValue" : 600,
+          "betId" : 252,
+          "resultCode" : 3,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "1-2",
+          "oddDescription" : "1-2",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|3",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|51|0|0|0|0|0|0|3"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 56759,
+          "betCode" : 51,
+          "oddValue" : 245,
+          "betId" : 252,
+          "resultCode" : 4,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "0-2",
+          "oddDescription" : "0-2",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|4",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|56759|51|0|0|0|0|0|0|4"
+        } ],
+        "dictionaryKeys" : "252"
+      } ]
+    } ],
+    "scoreboardInfo" : null,
+    "eventInfo" : {
+      "disciplineCode" : 3,
+      "meetingCode" : 722,
+      "programCode" : 35033,
+      "eventCode" : 56759,
+      "countryCode" : "1119",
+      "disciplineDescription" : "TENNIS",
+      "meetingDescription" : "ITF Spain",
+      "eventDescription" : "Corwin, Felix - Dhamne, Manas",
+      "countryDescription" : "ITF",
+      "eventData" : 1736941500000,
+      "aliasUrl" : "corwin-felix-dhamne-manas-202501151245",
+      "rapid" : false,
+      "promo" : false,
+      "streaming" : false,
+      "programBetradar" : true,
+      "scoreboard" : false,
+      "live" : true,
+      "betsNumber" : 8,
+      "programBetradarInfo" : {
+        "matchId" : 0
+      },
+      "legaturaAAMS" : 0,
+      "scoreType" : 1,
+      "timeLive" : "Set 1, Game 7",
+      "teamHome" : {
+        "description" : "Corwin, Felix",
+        "score" : "0",
+        "totalPeriod" : "0",
+        "scoreList" : [ "2" ]
+      },
+      "teamAway" : {
+        "description" : "Dhamne, Manas",
+        "score" : "0",
+        "totalPeriod" : "0",
+        "scoreList" : [ "4" ]
+      }
+    },
+    "groupData" : {
+      "groupList" : [ {
+        "groupId" : 721,
+        "title" : "POPULAR",
+        "aliasUrl" : "Popular-live",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      }, {
+        "groupId" : 722,
+        "title" : "SET",
+        "aliasUrl" : "Set-live",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      }, {
+        "groupId" : 723,
+        "title" : "GAMES",
+        "aliasUrl" : "game-live",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      }, {
+        "groupId" : -1,
+        "title" : "ALL",
+        "aliasUrl" : "tutte",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      } ]
+    },
+    "breadCrumbInfo" : {
+      "navigationPathData" : [ {
+        "code" : "3",
+        "aliasUrl" : "tennis",
+        "description" : "TENNIS",
+        "iconCode" : "3",
+        "itemType" : "DISCIPLINE",
+        "dictionaryKeys" : "3",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.DisciplineVO"
+      }, {
+        "code" : "1119",
+        "aliasUrl" : "itf",
+        "description" : "ITF",
+        "iconCode" : "1119",
+        "itemType" : "COUNTRY",
+        "dictionaryKeys" : "1119",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.CountryVO"
+      }, {
+        "code" : "722",
+        "aliasUrl" : "es-itf-spagna",
+        "description" : "ITF Spain",
+        "iconCode" : "1119",
+        "itemType" : "MEETING",
+        "dictionaryKeys" : "3|722",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.MeetingVO"
+      }, {
+        "code" : "56759",
+        "aliasUrl" : "corwin-felix-dhamne-manas-202501151245",
+        "description" : "Corwin, Felix - Dhamne, Manas",
+        "iconCode" : "1119",
+        "itemType" : "EVENT",
+        "dictionaryKeys" : "35033|56759",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.bet.EventVO"
+      } ],
+      "fullUrl" : "/tennis/es-itf-spagna/corwin-felix-dhamne-manas-202501151245"
+    }
+  }
+}

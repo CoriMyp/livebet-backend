@@ -1,0 +1,25 @@
+user:
+  email: solodovnuk.v@gmail.com
+  password: Carica579
+  capsolver_key: CAP-3024BA3B94E604F51751EDCEF9C21DF2
+
+pin:
+  url: https://api.pinnacle.com/
+  events_url: v1/fixtures
+  odds_url: v1/odds
+  timeout: 10
+  live:
+    events_interval: 20
+    odds_interval: 2
+  prematch:
+    events_interval: 40
+    odds_interval: 15
+
+  proxy: socks5://rabcheniukm:NKN3g3yWJH@45.39.206.154:49155 # Sbbet
+
+  sport:
+    football: true
+    tennis: false
+    basketball: false
+
+  parse_live: true

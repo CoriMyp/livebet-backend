@@ -1,0 +1,411 @@
+{
+  "code" : 1,
+  "description" : "ok",
+  "result" : {
+    "betGroupList" : [ {
+      "betId" : 15288,
+      "layoutType" : 1,
+      "betDescription" : "WINNER (RETIREMENT EXCLUDED)",
+      "oddGroupList" : [ {
+        "betId" : 15288,
+        "oddGroupDescription" : "WINNER (RETIREMENT EXCLUDED) ",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "{0} ",
+        "additionalDescription" : "",
+        "alternativeDescription" : "WINNER",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 20540,
+          "oddValue" : 410,
+          "betId" : 15288,
+          "resultCode" : 1,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "15288|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|20540|0|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 20540,
+          "oddValue" : 113,
+          "betId" : 15288,
+          "resultCode" : 2,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "15288|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|20540|0|0|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "15288"
+      } ]
+    }, {
+      "betId" : 15289,
+      "layoutType" : 3,
+      "betDescription" : "SET WINNER (RETIREMENT EXCLUDED)",
+      "oddGroupList" : [ {
+        "betId" : 15289,
+        "oddGroupDescription" : "Set 2",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "Set 2",
+        "additionalDescription" : "Set 2",
+        "alternativeDescription" : "SET WINNER",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 22368,
+          "oddValue" : 240,
+          "betId" : 15289,
+          "resultCode" : 1,
+          "additionalInfo" : [ 2, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|22368|2|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 22368,
+          "oddValue" : 147,
+          "betId" : 15289,
+          "resultCode" : 2,
+          "additionalInfo" : [ 2, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|22368|2|0|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "15289"
+      }, {
+        "betId" : 15289,
+        "oddGroupDescription" : "Set 3",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "Set 3",
+        "additionalDescription" : "Set 3",
+        "alternativeDescription" : "SET WINNER",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 22368,
+          "oddValue" : 170,
+          "betId" : 15289,
+          "resultCode" : 1,
+          "additionalInfo" : [ 3, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|22368|3|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 22368,
+          "oddValue" : 195,
+          "betId" : 15289,
+          "resultCode" : 2,
+          "additionalInfo" : [ 3, 0, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "15289|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|22368|3|0|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "15289"
+      } ]
+    }, {
+      "betId" : 4628,
+      "layoutType" : 3,
+      "betDescription" : "GAME BETTING",
+      "oddGroupList" : [ {
+        "betId" : 4628,
+        "oddGroupDescription" : "S2 Game 8",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "S2 Game 8",
+        "additionalDescription" : "S2 Game 8",
+        "alternativeDescription" : "Game H/H",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 13465,
+          "oddValue" : 103,
+          "betId" : 4628,
+          "resultCode" : 1,
+          "additionalInfo" : [ 2, 8, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|13465|2|8|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 13465,
+          "oddValue" : 575,
+          "betId" : 4628,
+          "resultCode" : 2,
+          "additionalInfo" : [ 2, 8, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|13465|2|8|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "4628"
+      }, {
+        "betId" : 4628,
+        "oddGroupDescription" : "S2 Game 9",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "msgFormatPatternOddGroupDescription" : "S2 Game 9",
+        "additionalDescription" : "S2 Game 9",
+        "alternativeDescription" : "Game H/H",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 13465,
+          "oddValue" : 210,
+          "betId" : 4628,
+          "resultCode" : 1,
+          "additionalInfo" : [ 2, 9, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "1",
+          "oddDescription" : "1",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|13465|2|9|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 13465,
+          "oddValue" : 150,
+          "betId" : 4628,
+          "resultCode" : 2,
+          "additionalInfo" : [ 2, 9, 0, 0, 0, 0 ],
+          "addInfo" : true,
+          "multiBet" : false,
+          "boxTitle" : "2",
+          "oddDescription" : "2",
+          "listCode" : 2,
+          "dictionaryKeys" : "4628|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|13465|2|9|0|0|0|0|2"
+        } ],
+        "dictionaryKeys" : "4628"
+      } ]
+    }, {
+      "betId" : 252,
+      "layoutType" : 5,
+      "betDescription" : "SET BETTING (BEST OF 3)",
+      "oddGroupList" : [ {
+        "betId" : 252,
+        "oddGroupDescription" : "SET BETTING (BEST OF 3)",
+        "dictionaryClassOddGroupDescription" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetModelVO",
+        "oddList" : [ {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 51,
+          "oddValue" : 100,
+          "betId" : 252,
+          "resultCode" : 1,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "2-0",
+          "oddDescription" : "2-0",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|1",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|51|0|0|0|0|0|0|1"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 51,
+          "oddValue" : 395,
+          "betId" : 252,
+          "resultCode" : 2,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "2-1",
+          "oddDescription" : "2-1",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|2",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|51|0|0|0|0|0|0|2"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 51,
+          "oddValue" : 440,
+          "betId" : 252,
+          "resultCode" : 3,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "1-2",
+          "oddDescription" : "1-2",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|3",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|51|0|0|0|0|0|0|3"
+        }, {
+          "programCode" : 35033,
+          "eventCode" : 46431,
+          "betCode" : 51,
+          "oddValue" : 139,
+          "betId" : 252,
+          "resultCode" : 4,
+          "additionalInfo" : [ 0, 0, 0, 0, 0, 0 ],
+          "addInfo" : false,
+          "multiBet" : false,
+          "boxTitle" : "0-2",
+          "oddDescription" : "0-2",
+          "listCode" : 20,
+          "dictionaryKeys" : "252|4",
+          "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.StaticResultVO",
+          "oddId" : "35033|46431|51|0|0|0|0|0|0|4"
+        } ],
+        "dictionaryKeys" : "252"
+      } ]
+    } ],
+    "scoreboardInfo" : {
+      "providerScoreBoardId" : 50,
+      "scoreBoardId" : 0
+    },
+    "eventInfo" : {
+      "disciplineCode" : 3,
+      "meetingCode" : 704,
+      "programCode" : 35033,
+      "eventCode" : 46431,
+      "countryCode" : "1119",
+      "disciplineDescription" : "TENNIS",
+      "meetingDescription" : "ITF India",
+      "eventDescription" : "Chaudhari, Vaidehi - Barkova, Tatiana",
+      "countryDescription" : "ITF",
+      "eventData" : 1736939700000,
+      "aliasUrl" : "chaudhari-vaidehi-prozorova-tatiana-202501151215",
+      "rapid" : false,
+      "promo" : false,
+      "streaming" : false,
+      "programBetradar" : true,
+      "scoreboard" : true,
+      "live" : true,
+      "betsNumber" : 8,
+      "programBetradarInfo" : {
+        "matchId" : 0
+      },
+      "scoreboardInfo" : {
+        "providerScoreBoardId" : 50,
+        "scoreBoardId" : 0
+      },
+      "legaturaAAMS" : 0,
+      "scoreType" : 1,
+      "timeLive" : "Set 2, Game 8",
+      "teamHome" : {
+        "description" : "Chaudhari, Vaidehi",
+        "score" : "40",
+        "totalPeriod" : "0",
+        "scoreList" : [ "4", "3" ]
+      },
+      "teamAway" : {
+        "description" : "Barkova, Tatiana",
+        "score" : "15",
+        "totalPeriod" : "1",
+        "scoreList" : [ "6", "4" ]
+      }
+    },
+    "groupData" : {
+      "groupList" : [ {
+        "groupId" : 721,
+        "title" : "POPULAR",
+        "aliasUrl" : "Popular-live",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      }, {
+        "groupId" : 722,
+        "title" : "SET",
+        "aliasUrl" : "Set-live",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      }, {
+        "groupId" : 723,
+        "title" : "GAMES",
+        "aliasUrl" : "game-live",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      }, {
+        "groupId" : -1,
+        "title" : "ALL",
+        "aliasUrl" : "tutte",
+        "groupType" : 0,
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.BetGroupVO"
+      } ]
+    },
+    "breadCrumbInfo" : {
+      "navigationPathData" : [ {
+        "code" : "3",
+        "aliasUrl" : "tennis",
+        "description" : "TENNIS",
+        "iconCode" : "3",
+        "itemType" : "DISCIPLINE",
+        "dictionaryKeys" : "3",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.DisciplineVO"
+      }, {
+        "code" : "1119",
+        "aliasUrl" : "itf",
+        "description" : "ITF",
+        "iconCode" : "1119",
+        "itemType" : "COUNTRY",
+        "dictionaryKeys" : "1119",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.CountryVO"
+      }, {
+        "code" : "704",
+        "aliasUrl" : "in-itf-india",
+        "description" : "ITF India",
+        "iconCode" : "1119",
+        "itemType" : "MEETING",
+        "dictionaryKeys" : "3|704",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.anag.MeetingVO"
+      }, {
+        "code" : "46431",
+        "aliasUrl" : "chaudhari-vaidehi-prozorova-tatiana-202501151215",
+        "description" : "Chaudhari, Vaidehi - Barkova, Tatiana",
+        "iconCode" : "1119",
+        "itemType" : "EVENT",
+        "dictionaryKeys" : "35033|46431",
+        "dictionaryClass" : "it.eurobet.sport.schedule.model.variation.vo.bet.EventVO"
+      } ],
+      "fullUrl" : "/tennis/in-itf-india/chaudhari-vaidehi-prozorova-tatiana-202501151215"
+    }
+  }
+}

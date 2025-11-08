@@ -1,0 +1,25 @@
+api:
+  url: https://sbbet.me
+  grpc_url: https://n-go-grpc.sbbet.me
+  options_url: https://n-grpc.sbbet.me
+  proxy: socks5://rabcheniukm:NKN3g3yWJH@45.39.206.154:49155 # Italy Ladbrokes proxy
+  timeout: 20
+  live:
+    events_interval: 3
+  prematch:
+    events_interval: 20
+
+
+  sport:
+    football: true
+    tennis: true
+
+  ask_home_team_name: false
+  print_event: true
+  print_parsed_data: false
+  print_unparsed_data: false
+
+  parse_live: true
+
+port: 9008
+

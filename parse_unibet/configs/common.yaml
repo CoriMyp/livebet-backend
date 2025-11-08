@@ -1,0 +1,16 @@
+api:
+  url: https://eu1.offering-api.kambicdn.com/offering/v2018/ubbe
+  timeout: 5
+  live_url: /listView/{sport}/all/all/all/in-play.json
+  prematch_url: /listView/{sport}.json
+  odds_url: /betoffer/event/{matchId}.json
+  proxies:
+    - "socks5://AllivanService:ProxyAll1van@154.7.188.74:5089" # from unibet
+    - "socks5://rabcheniukm:NKN3g3yWJH@45.39.206.154:49155"    # our proxy
+  interval_match: 5
+  interval_odds: 2
+
+sport:
+  football: true
+  tennis: true
+  basketball: true

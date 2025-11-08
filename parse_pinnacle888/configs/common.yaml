@@ -1,0 +1,21 @@
+pin:
+  url: https://api.pinnacle888.com/
+  events_url: v3/fixtures
+  odds_url: v3/odds
+  username: DR1481124
+  password: 'Amagoch19re'
+  proxy: socks5://AllivanService:ProxyAll1van@154.7.188.74:5089
+  timeout: 4
+  live:
+    events_interval: 12
+    odds_interval: 3
+  prematch:
+    events_interval: 40
+    odds_interval: 15
+
+  sport:
+    football: true
+    tennis: true
+    basketball: true
+
+  parse_live: true

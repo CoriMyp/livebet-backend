@@ -1,0 +1,503 @@
+{
+  "games": [
+    {
+      "id": 28936331,
+      "follows": 28939031,
+      "alternativeIds": {
+        "livegameId": 2893633,
+        "prematchKey": 3182578602,
+        "previousKeys": []
+      },
+      "agencyIds": {"betgenius": 11753768, "betradar": 56857361},
+      "isTopGame": false,
+      "hasVideo": false,
+      "teams": [
+        {
+          "order": 0,
+          "id": 47685,
+          "name": "Gakhov, Ivan",
+          "middleName": "Gakhov, Ivan",
+          "shortName": "Gakhov",
+          "textId": 1099511794231
+        },
+        {
+          "order": 1,
+          "id": 184253,
+          "name": "Rehberg, Max Hans",
+          "middleName": "Rehberg, Max",
+          "shortName": "Rehberg",
+          "textId": 1099511950618
+        }
+      ],
+      "startTime": "2025-01-08T13:08:00Z",
+      "type": 1,
+      "sport": 2,
+      "leagueInfo": {
+        "id": 114888,
+        "name": "Tennis - Challenger Oeiras Singles",
+        "middleName": "Challenger Oeiras Singles",
+        "shortName": "Challenger Oeiras Singles",
+        "longTerm": false
+      },
+      "countryInfo": {"id": 13, "name": "Portugal", "shortName": "POR"},
+      "gameInfo": {
+        "score": "30:15",
+        "standings": [
+          {
+            "order": 0,
+            "score": "30",
+            "isServing": true,
+            "legs": [ {"score": 5, "hasWon": false}, {"score": 0} ]
+          },
+          {
+            "order": 1,
+            "score": "15",
+            "isServing": false,
+            "legs": [ {"score": 7, "hasWon": true}, {"score": 1} ]
+          }
+        ],
+        "penalties": [],
+        "timings": {"clock": 68, "unit": "Min."},
+        "legInfos": {"count": 3, "current": 2, "hasOvertimeLeg": false}
+      },
+      "startedAt": "2025-01-08T13:13:28Z",
+      "isBetbuilderCapable": false,
+      "markets": [
+        {
+          "id": 3031,
+          "follows": 1,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [1],
+          "text": "Who will win the match?",
+          "textId": 2199023255855,
+          "isPrimary": true,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1047,
+          "tips": [
+            {
+              "id": 303101,
+              "oddsId": 64150027671,
+              "text": "1",
+              "textId": 3302829850927,
+              "odds": 600
+            },
+            {
+              "id": 303103,
+              "oddsId": 64150027671,
+              "text": "2",
+              "textId": 3311419785519,
+              "odds": 112
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 5191,
+          "follows": 3031,
+          "alternativeIds": [],
+          "categoryIds": [1, 13],
+          "subcategoryIds": [],
+          "text": "Who will win the 2nd set?",
+          "textId": 2199023256071,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1051,
+          "tips": [
+            {
+              "id": 519101,
+              "oddsId": 64150027711,
+              "text": "1",
+              "textId": 3302829851143,
+              "odds": 300
+            },
+            {
+              "id": 519103,
+              "oddsId": 64150027711,
+              "text": "2",
+              "textId": 3311419785735,
+              "odds": 136
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 5201,
+          "follows": 5191,
+          "alternativeIds": [],
+          "categoryIds": [1, 13],
+          "subcategoryIds": [],
+          "text": "Who will win the 3rd set?",
+          "textId": 2199023256072,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1005,
+          "tips": [
+            {
+              "id": 520101,
+              "oddsId": 64149942621,
+              "text": "1",
+              "textId": 3302829851144,
+              "odds": 200
+            },
+            {
+              "id": 520103,
+              "oddsId": 64149942621,
+              "text": "2",
+              "textId": 3311419785736,
+              "odds": 173
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 881,
+          "follows": 5201,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "Who will win the 3rd game in the 2nd set?",
+          "textId": 2199023255640,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1027,
+          "tips": [
+            {
+              "id": 88101,
+              "oddsId": 64149959261,
+              "text": "1",
+              "textId": 3302829850712,
+              "odds": 400
+            },
+            {
+              "id": 88103,
+              "oddsId": 64149959261,
+              "text": "2",
+              "textId": 3311419785304,
+              "odds": 122
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 6791,
+          "follows": 881,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "3. Game over deuce in 2nd set",
+          "textId": 2199023256231,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1028,
+          "tips": [
+            {
+              "id": 679101,
+              "oddsId": 64149959271,
+              "text": "YES",
+              "textId": 3302829851303,
+              "odds": 375
+            },
+            {
+              "id": 679103,
+              "oddsId": 64149959271,
+              "text": "NO",
+              "textId": 3311419785895,
+              "odds": 125
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 7381,
+          "follows": 6791,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "3. Game to 0 in 2nd set",
+          "textId": 2199023256290,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1030,
+          "tips": [
+            {
+              "id": 738101,
+              "oddsId": 64149995621,
+              "text": "1",
+              "textId": 3302829851362,
+              "odds": 2900
+            },
+            {
+              "id": 738103,
+              "oddsId": 64149995621,
+              "text": "2",
+              "textId": 3311419785954,
+              "odds": 500
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 7971,
+          "follows": 7381,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "3. Game to 15 in 2nd set",
+          "textId": 2199023256349,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1031,
+          "tips": [
+            {
+              "id": 797101,
+              "oddsId": 64149995631,
+              "text": "1",
+              "textId": 3302829851421,
+              "odds": 1500
+            },
+            {
+              "id": 797103,
+              "oddsId": 64149995631,
+              "text": "2",
+              "textId": 3311419786013,
+              "odds": 375
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 8561,
+          "follows": 7971,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "3. Game to 30 in 2nd set",
+          "textId": 2199023256408,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1032,
+          "tips": [
+            {
+              "id": 856101,
+              "oddsId": 64149995641,
+              "text": "1",
+              "textId": 3302829851480,
+              "odds": 1000
+            },
+            {
+              "id": 856103,
+              "oddsId": 64149995641,
+              "text": "2",
+              "textId": 3311419786072,
+              "odds": 400
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9151,
+          "follows": 8561,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "3. Game to 40 in 2nd set",
+          "textId": 2199023256467,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1033,
+          "tips": [
+            {
+              "id": 915101,
+              "oddsId": 64149995651,
+              "text": "1",
+              "textId": 3302829851539,
+              "odds": 1200
+            },
+            {
+              "id": 915103,
+              "oddsId": 64149995651,
+              "text": "2",
+              "textId": 3311419786131,
+              "odds": 450
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 11751,
+          "follows": 9151,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "1st point in 3th game in 2nd set",
+          "textId": 2199023256727,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1024,
+          "tips": [
+            {
+              "id": 1175101,
+              "oddsId": 64149959231,
+              "text": "1",
+              "textId": 3302829851799,
+              "odds": 250
+            },
+            {
+              "id": 1175103,
+              "oddsId": 64149959231,
+              "text": "2",
+              "textId": 3311419786391,
+              "odds": 150
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 11761,
+          "follows": 11751,
+          "alternativeIds": [],
+          "categoryIds": [12],
+          "subcategoryIds": [],
+          "text": "2nd point in 3th game in 2nd set",
+          "textId": 2199023256728,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1026,
+          "tips": [
+            {
+              "id": 1176101,
+              "oddsId": 64149959251,
+              "text": "1",
+              "textId": 3302829851800,
+              "odds": 250
+            },
+            {
+              "id": 1176103,
+              "oddsId": 64149959251,
+              "text": "2",
+              "textId": 3311419786392,
+              "odds": 150
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9681,
+          "follows": 11761,
+          "alternativeIds": [],
+          "categoryIds": [10],
+          "subcategoryIds": [],
+          "text": "Tie-break in 2nd set",
+          "textId": 2199023256520,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1050,
+          "tips": [
+            {
+              "id": 968101,
+              "oddsId": 64150027701,
+              "text": "YES",
+              "textId": 3302829851592,
+              "odds": 550
+            },
+            {
+              "id": 968103,
+              "oddsId": 64150027701,
+              "text": "NO",
+              "textId": 3311419786184,
+              "odds": 114
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9651,
+          "follows": 9681,
+          "alternativeIds": [],
+          "categoryIds": [13],
+          "subcategoryIds": [],
+          "text": "Set betting 2:0 / 0:2",
+          "textId": 2199023256517,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1049,
+          "tips": [
+            {
+              "id": 965101,
+              "oddsId": 64150027691,
+              "text": "1",
+              "textId": 3302829851589,
+              "odds": 100
+            },
+            {
+              "id": 965103,
+              "oddsId": 64150027691,
+              "text": "2",
+              "textId": 3311419786181,
+              "odds": 133
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 9661,
+          "follows": 9651,
+          "alternativeIds": [],
+          "categoryIds": [13],
+          "subcategoryIds": [],
+          "text": "Set betting 2:1 / 1:2",
+          "textId": 2199023256518,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 0,
+          "betnumber": 1048,
+          "tips": [
+            {
+              "id": 966101,
+              "oddsId": 64150027681,
+              "text": "1",
+              "textId": 3302829851590,
+              "odds": 600
+            },
+            {
+              "id": 966103,
+              "oddsId": 64150027681,
+              "text": "2",
+              "textId": 3311419786182,
+              "odds": 550
+            }
+          ],
+          "placeholders": []
+        }
+      ]
+    }
+  ]
+}

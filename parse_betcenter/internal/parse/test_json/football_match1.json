@@ -1,0 +1,1366 @@
+{
+  "games": [
+    {
+      "id": 28922451,
+      "follows": 28922441,
+      "alternativeIds": {
+        "livegameId": 2892245,
+        "prematchKey": 3182424542,
+        "previousKeys": []
+      },
+      "agencyIds": {"betgenius": 11597396, "betradar": 55155301},
+      "isTopGame": false,
+      "hasVideo": false,
+      "teams": [
+        {
+          "order": 0,
+          "id": 330232,
+          "name": "Khor Fakkan Club",
+          "middleName": "Khor Fakkan Club",
+          "shortName": "Khor Fakkan Club",
+          "textId": 1099512116676
+        },
+        {
+          "order": 1,
+          "id": 109691,
+          "name": "Baniyas SC",
+          "middleName": "Baniyas SC",
+          "shortName": "Baniyas.",
+          "textId": 1099511863420
+        }
+      ],
+      "startTime": "2025-01-06T12:55:00Z",
+      "type": 1,
+      "sport": 1,
+      "leagueInfo": {
+        "id": 4952,
+        "name": "United Arab Emirates Arabian Gulf League",
+        "middleName": "Arabian Gulf League",
+        "shortName": "Arabian Gulf League",
+        "longTerm": false
+      },
+      "countryInfo": {"id": 154, "name": "UAE", "shortName": "UAE"},
+      "gameInfo": {
+        "score": "1:0",
+        "standings": [
+          {
+            "order": 0,
+            "score": "1",
+            "legs": [ {"score": 1} ]
+          },
+          {
+            "order": 1,
+            "score": "0",
+            "legs": [ {"score": 0} ]
+          }
+        ],
+        "penalties": [
+          {"order": 0, "penalty": []},
+          {
+            "order": 1,
+            "penalty": [ {"type": "Penalty.YellowCard", "amount": 1} ]
+          }
+        ],
+        "timings": {"clock": 23, "unit": "Min."},
+        "currentPhase": {
+          "clockIsStopped": false,
+          "isBreak"       : false,
+          "isOvertime"    : false,
+          "isPenalty"     : false
+        },
+        "legInfos": {"count": 2, "current": 1, "hasOvertimeLeg": true}
+      },
+      "startedAt": "2025-01-06T12:55:09Z",
+      "isBetbuilderCapable": false,
+      "markets": [
+        {
+          "id": 11,
+          "follows": 1,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [1],
+          "text": "Who will win the match?",
+          "textId": 2199023255553,
+          "isPrimary": true,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 443,
+          "tips": [
+            {
+              "id": 1101,
+              "oddsId": 64117027071,
+              "text": "1",
+              "textId": 3302829850625,
+              "odds": 167
+            },
+            {
+              "id": 1102,
+              "oddsId": 64117027071,
+              "text": "X",
+              "textId": 3307124817921,
+              "odds": 340
+            },
+            {
+              "id": 1103,
+              "oddsId": 64117027071,
+              "text": "2",
+              "textId": 3311419785217,
+              "odds": 433
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17841,
+          "follows": 11,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [5],
+          "text": "Double chance",
+          "textId": 2199023257336,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 426,
+          "tips": [
+            {
+              "id": 1784101,
+              "oddsId": 64117006051,
+              "text": "1/X",
+              "textId": 3302829852408,
+              "odds": 118
+            },
+            {
+              "id": 1784102,
+              "oddsId": 64117006051,
+              "text": "1/2",
+              "textId": 3307124819704,
+              "odds": 120
+            },
+            {
+              "id": 1784103,
+              "oddsId": 64117006051,
+              "text": "X/2",
+              "textId": 3311419787000,
+              "odds": 200
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 41,
+          "follows": 17841,
+          "alternativeIds": [],
+          "categoryIds": [1, 3],
+          "subcategoryIds": [],
+          "text": "Who will score the 2nd goal?",
+          "textId": 2199023255556,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 450,
+          "tips": [
+            {
+              "id": 4101,
+              "oddsId": 64117034391,
+              "text": "1",
+              "textId": 3302829850628,
+              "odds": 245
+            },
+            {
+              "id": 4102,
+              "oddsId": 64117034391,
+              "text": "X",
+              "textId": 3307124817924,
+              "odds": 720
+            },
+            {
+              "id": 4103,
+              "oddsId": 64117034391,
+              "text": "2",
+              "textId": 3311419785220,
+              "odds": 172
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 401,
+          "follows": 41,
+          "alternativeIds": [],
+          "categoryIds": [1, 4],
+          "subcategoryIds": [6],
+          "text": "Who will win the match? (HC 0:1)",
+          "textId": 2199023255592,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "hcAnchor": 1.0,
+          "hc": "0:1",
+          "oddsBalance": 140,
+          "combiCat": 1,
+          "betnumber": 405,
+          "tips": [
+            {
+              "id": 40101,
+              "oddsId": 64117001461,
+              "text": "1",
+              "textId": 3302829850664,
+              "odds": 340
+            },
+            {
+              "id": 40102,
+              "oddsId": 64117001461,
+              "text": "X",
+              "textId": 3307124817960,
+              "odds": 300
+            },
+            {
+              "id": 40103,
+              "oddsId": 64117001461,
+              "text": "2",
+              "textId": 3311419785256,
+              "odds": 200
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 411,
+          "follows": 401,
+          "alternativeIds": [],
+          "categoryIds": [1, 4],
+          "subcategoryIds": [6],
+          "text": "Who will win the match? (HC 0:2)",
+          "textId": 2199023255593,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "hcAnchor": 2.0,
+          "hc": "0:2",
+          "oddsBalance": 721,
+          "combiCat": 1,
+          "betnumber": 404,
+          "tips": [
+            {
+              "id": 41101,
+              "oddsId": 64117001451,
+              "text": "1",
+              "textId": 3302829850665,
+              "odds": 850
+            },
+            {
+              "id": 41102,
+              "oddsId": 64117001451,
+              "text": "X",
+              "textId": 3307124817961,
+              "odds": 450
+            },
+            {
+              "id": 41103,
+              "oddsId": 64117001451,
+              "text": "2",
+              "textId": 3311419785257,
+              "odds": 129
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 451,
+          "follows": 411,
+          "alternativeIds": [],
+          "categoryIds": [1, 4],
+          "subcategoryIds": [6],
+          "text": "Who will win the match? (HC 1:0)",
+          "textId": 2199023255597,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "hcAnchor": -1.0,
+          "hc": "1:0",
+          "oddsBalance": 982,
+          "combiCat": 1,
+          "betnumber": 427,
+          "tips": [
+            {
+              "id": 45101,
+              "oddsId": 64117006061,
+              "text": "1",
+              "textId": 3302829850669,
+              "odds": 118
+            },
+            {
+              "id": 45102,
+              "oddsId": 64117006061,
+              "text": "X",
+              "textId": 3307124817965,
+              "odds": 550
+            },
+            {
+              "id": 45103,
+              "oddsId": 64117006061,
+              "text": "2",
+              "textId": 3311419785261,
+              "odds": 1100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 21,
+          "follows": 451,
+          "alternativeIds": [],
+          "categoryIds": [5],
+          "subcategoryIds": [21],
+          "text": "Who will win the 1st half?",
+          "textId": 2199023255554,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 439,
+          "tips": [
+            {
+              "id": 2101,
+              "oddsId": 64117023451,
+              "text": "1",
+              "textId": 3302829850626,
+              "odds": 129
+            },
+            {
+              "id": 2102,
+              "oddsId": 64117023451,
+              "text": "X",
+              "textId": 3307124817922,
+              "odds": 375
+            },
+            {
+              "id": 2103,
+              "oddsId": 64117023451,
+              "text": "2",
+              "textId": 3311419785218,
+              "odds": 1300
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 36411,
+          "follows": 21,
+          "alternativeIds": [],
+          "categoryIds": [3, 5],
+          "subcategoryIds": [],
+          "text": "Who will score the 2nd goal in the 1st half?",
+          "textId": 2199023259193,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 455,
+          "tips": [
+            {
+              "id": 3641101,
+              "oddsId": 64117041651,
+              "text": "1",
+              "textId": 3302829854265,
+              "odds": 400
+            },
+            {
+              "id": 3641102,
+              "oddsId": 64117041651,
+              "text": "X",
+              "textId": 3307124821561,
+              "odds": 180
+            },
+            {
+              "id": 3641103,
+              "oddsId": 64117041651,
+              "text": "2",
+              "textId": 3311419788857,
+              "odds": 300
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 241,
+          "follows": 36411,
+          "alternativeIds": [],
+          "categoryIds": [5],
+          "subcategoryIds": [],
+          "text": "Who will win the second half?",
+          "textId": 2199023255576,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 399,
+          "tips": [
+            {
+              "id": 24101,
+              "oddsId": 64117001401,
+              "text": "1",
+              "textId": 3302829850648,
+              "odds": 350
+            },
+            {
+              "id": 24102,
+              "oddsId": 64117001401,
+              "text": "X",
+              "textId": 3307124817944,
+              "odds": 238
+            },
+            {
+              "id": 24103,
+              "oddsId": 64117001401,
+              "text": "2",
+              "textId": 3311419785240,
+              "odds": 238
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 109431,
+          "follows": 241,
+          "alternativeIds": [],
+          "categoryIds": [5],
+          "subcategoryIds": [],
+          "text": "2nd half 1-2 (X = money back)",
+          "textId": 2199023266495,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 400,
+          "tips": [
+            {
+              "id": 10943101,
+              "oddsId": 64117001411,
+              "text": "1",
+              "textId": 3302829861567,
+              "odds": 238
+            },
+            {
+              "id": 10943103,
+              "oddsId": 64117001411,
+              "text": "2",
+              "textId": 3311419796159,
+              "odds": 153
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 331,
+          "follows": 109431,
+          "alternativeIds": [],
+          "categoryIds": [1, 2],
+          "subcategoryIds": [9, 4],
+          "text": "Over + / Under - 2.5 goals",
+          "textId": 2199023255585,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 2.5,
+          "oddsBalance": 100,
+          "combiCat": 1,
+          "betnumber": 434,
+          "tips": [
+            {
+              "id": 33101,
+              "oddsId": 64117018751,
+              "text": "3+",
+              "textId": 3302829850657,
+              "odds": 150
+            },
+            {
+              "id": 33103,
+              "oddsId": 64117018751,
+              "text": "0-2",
+              "textId": 3311419785249,
+              "odds": 250
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 341,
+          "follows": 331,
+          "alternativeIds": [],
+          "categoryIds": [1, 2],
+          "subcategoryIds": [9],
+          "text": "Over + / Under - 3.5 goals",
+          "textId": 2199023255586,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 3.5,
+          "oddsBalance": 118,
+          "combiCat": 1,
+          "betnumber": 456,
+          "tips": [
+            {
+              "id": 34101,
+              "oddsId": 64117045531,
+              "text": "4+",
+              "textId": 3302829850658,
+              "odds": 262
+            },
+            {
+              "id": 34103,
+              "oddsId": 64117045531,
+              "text": "0-3",
+              "textId": 3311419785250,
+              "odds": 144
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 351,
+          "follows": 341,
+          "alternativeIds": [],
+          "categoryIds": [1, 2],
+          "subcategoryIds": [9],
+          "text": "Over + / Under - 4.5 goals",
+          "textId": 2199023255587,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 4.5,
+          "oddsBalance": 383,
+          "combiCat": 1,
+          "betnumber": 391,
+          "tips": [
+            {
+              "id": 35101,
+              "oddsId": 64116993261,
+              "text": "5+",
+              "textId": 3302829850659,
+              "odds": 500
+            },
+            {
+              "id": 35103,
+              "oddsId": 64116993261,
+              "text": "0-4",
+              "textId": 3311419785251,
+              "odds": 117
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 391,
+          "follows": 351,
+          "alternativeIds": [],
+          "categoryIds": [3, 5],
+          "subcategoryIds": [26],
+          "text": "Over + / Under - 1.5 goals (1st half)",
+          "textId": 2199023255591,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 1.5,
+          "oddsBalance": 11,
+          "combiCat": 1,
+          "betnumber": 454,
+          "tips": [
+            {
+              "id": 39101,
+              "oddsId": 64117041641,
+              "text": "2+",
+              "textId": 3302829850663,
+              "odds": 191
+            },
+            {
+              "id": 39103,
+              "oddsId": 64117041641,
+              "text": "0-1",
+              "textId": 3311419785255,
+              "odds": 180
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17441,
+          "follows": 391,
+          "alternativeIds": [],
+          "categoryIds": [2, 3],
+          "subcategoryIds": [26],
+          "text": "Half time Total Goals Over + / Under - 2,5",
+          "textId": 2199023257296,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 2.5,
+          "oddsBalance": 436,
+          "combiCat": 1,
+          "betnumber": 438,
+          "tips": [
+            {
+              "id": 1744101,
+              "oddsId": 64117023441,
+              "text": "3+",
+              "textId": 3302829852368,
+              "odds": 550
+            },
+            {
+              "id": 1744103,
+              "oddsId": 64117023441,
+              "text": "0-2",
+              "textId": 3311419786960,
+              "odds": 114
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 144351,
+          "follows": 17441,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Half time Total Goals Over + / Under - 3,5",
+          "textId": 2199023269987,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 3.5,
+          "oddsBalance": 2198,
+          "combiCat": 1,
+          "betnumber": 447,
+          "tips": [
+            {
+              "id": 14435101,
+              "oddsId": 64117034361,
+              "text": "4+",
+              "textId": 3302829865059,
+              "odds": 2300
+            },
+            {
+              "id": 14435103,
+              "oddsId": 64117034361,
+              "text": "0-3",
+              "textId": 3311419799651,
+              "odds": 102
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17621,
+          "follows": 144351,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 1:0 / 0:1",
+          "textId": 2199023257314,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 448,
+          "tips": [
+            {
+              "id": 1762101,
+              "oddsId": 64117034371,
+              "text": "1:0",
+              "textId": 3302829852386,
+              "odds": 720
+            },
+            {
+              "id": 1762103,
+              "oddsId": 64117034371,
+              "text": "0:1",
+              "textId": 3311419786978,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17631,
+          "follows": 17621,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 2:0 / 0:2",
+          "textId": 2199023257315,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 428,
+          "tips": [
+            {
+              "id": 1763101,
+              "oddsId": 64117006071,
+              "text": "2:0",
+              "textId": 3302829852387,
+              "odds": 850
+            },
+            {
+              "id": 1763103,
+              "oddsId": 64117006071,
+              "text": "0:2",
+              "textId": 3311419786979,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17641,
+          "follows": 17631,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 2:1 / 1:2",
+          "textId": 2199023257316,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 412,
+          "tips": [
+            {
+              "id": 1764101,
+              "oddsId": 64117001531,
+              "text": "2:1",
+              "textId": 3302829852388,
+              "odds": 640
+            },
+            {
+              "id": 1764103,
+              "oddsId": 64117001531,
+              "text": "1:2",
+              "textId": 3311419786980,
+              "odds": 870
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17651,
+          "follows": 17641,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 3:0 / 0:3",
+          "textId": 2199023257317,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 411,
+          "tips": [
+            {
+              "id": 1765101,
+              "oddsId": 64117001521,
+              "text": "3:0",
+              "textId": 3302829852389,
+              "odds": 1600
+            },
+            {
+              "id": 1765103,
+              "oddsId": 64117001521,
+              "text": "0:3",
+              "textId": 3311419786981,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17661,
+          "follows": 17651,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 3:1 / 1:3",
+          "textId": 2199023257318,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 453,
+          "tips": [
+            {
+              "id": 1766101,
+              "oddsId": 64117039191,
+              "text": "3:1",
+              "textId": 3302829852390,
+              "odds": 1400
+            },
+            {
+              "id": 1766103,
+              "oddsId": 64117039191,
+              "text": "1:3",
+              "textId": 3311419786982,
+              "odds": 2000
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17671,
+          "follows": 17661,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 3:2 / 2:3",
+          "textId": 2199023257319,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 457,
+          "tips": [
+            {
+              "id": 1767101,
+              "oddsId": 64117045541,
+              "text": "3:2",
+              "textId": 3302829852391,
+              "odds": 1900
+            },
+            {
+              "id": 1767103,
+              "oddsId": 64117045541,
+              "text": "2:3",
+              "textId": 3311419786983,
+              "odds": 2100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17681,
+          "follows": 17671,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 4:0 / 0:4",
+          "textId": 2199023257320,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 445,
+          "tips": [
+            {
+              "id": 1768101,
+              "oddsId": 64117030871,
+              "text": "4:0",
+              "textId": 3302829852392,
+              "odds": 4500
+            },
+            {
+              "id": 1768103,
+              "oddsId": 64117030871,
+              "text": "0:4",
+              "textId": 3311419786984,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17691,
+          "follows": 17681,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 4:1 / 1:4",
+          "textId": 2199023257321,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 435,
+          "tips": [
+            {
+              "id": 1769101,
+              "oddsId": 64117018761,
+              "text": "4:1",
+              "textId": 3302829852393,
+              "odds": 3800
+            },
+            {
+              "id": 1769103,
+              "oddsId": 64117018761,
+              "text": "1:4",
+              "textId": 3311419786985,
+              "odds": 5100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17701,
+          "follows": 17691,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 4:2 / 2:4",
+          "textId": 2199023257322,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 430,
+          "tips": [
+            {
+              "id": 1770101,
+              "oddsId": 64117010001,
+              "text": "4:2",
+              "textId": 3302829852394,
+              "odds": 5100
+            },
+            {
+              "id": 1770103,
+              "oddsId": 64117010001,
+              "text": "2:4",
+              "textId": 3311419786986,
+              "odds": 5100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17711,
+          "follows": 17701,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 4:3 / 3:4",
+          "textId": 2199023257323,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 36,
+          "tips": [
+            {
+              "id": 1771101,
+              "oddsId": 64116738291,
+              "text": "4:3",
+              "textId": 3302829852395,
+              "odds": 5100
+            },
+            {
+              "id": 1771103,
+              "oddsId": 64116738291,
+              "text": "3:4",
+              "textId": 3311419786987,
+              "odds": 5100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17721,
+          "follows": 17711,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 5:0 / 0:5",
+          "textId": 2199023257324,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 264,
+          "tips": [
+            {
+              "id": 1772101,
+              "oddsId": 64116922781,
+              "text": "5:0",
+              "textId": 3302829852396,
+              "odds": 5100
+            },
+            {
+              "id": 1772103,
+              "oddsId": 64116922781,
+              "text": "0:5",
+              "textId": 3311419786988,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17731,
+          "follows": 17721,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 5:1 / 1:5",
+          "textId": 2199023257325,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 38,
+          "tips": [
+            {
+              "id": 1773101,
+              "oddsId": 64116738311,
+              "text": "5:1",
+              "textId": 3302829852397,
+              "odds": 5100
+            },
+            {
+              "id": 1773103,
+              "oddsId": 64116738311,
+              "text": "1:5",
+              "textId": 3311419786989,
+              "odds": 5100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 49011,
+          "follows": 17731,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 5:2 / 2:5",
+          "textId": 2199023260453,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 39,
+          "tips": [
+            {
+              "id": 4901101,
+              "oddsId": 64116738321,
+              "text": "5:2",
+              "textId": 3302829855525,
+              "odds": 5100
+            },
+            {
+              "id": 4901103,
+              "oddsId": 64116738321,
+              "text": "2:5",
+              "textId": 3311419790117,
+              "odds": 5100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17751,
+          "follows": 49011,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 1:1",
+          "textId": 2199023257327,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 458,
+          "tips": [
+            {
+              "id": 1775101,
+              "oddsId": 64117045551,
+              "text": "1:1",
+              "textId": 3302829852399,
+              "odds": 580
+            },
+            {
+              "id": 1775103,
+              "oddsId": 64117045551,
+              "text": "",
+              "textId": 3311419786991,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17761,
+          "follows": 17751,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 2:2",
+          "textId": 2199023257328,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 452,
+          "tips": [
+            {
+              "id": 1776101,
+              "oddsId": 64117039181,
+              "text": "2:2",
+              "textId": 3302829852400,
+              "odds": 970
+            },
+            {
+              "id": 1776103,
+              "oddsId": 64117039181,
+              "text": "",
+              "textId": 3311419786992,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 17771,
+          "follows": 17761,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 3:3",
+          "textId": 2199023257329,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 441,
+          "tips": [
+            {
+              "id": 1777101,
+              "oddsId": 64117027051,
+              "text": "3:3",
+              "textId": 3302829852401,
+              "odds": 4000
+            },
+            {
+              "id": 1777103,
+              "oddsId": 64117027051,
+              "text": "",
+              "textId": 3311419786993,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 49771,
+          "follows": 17771,
+          "alternativeIds": [],
+          "categoryIds": [1],
+          "subcategoryIds": [],
+          "text": "Correct score 4:4",
+          "textId": 2199023260529,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 20,
+          "tips": [
+            {
+              "id": 4977101,
+              "oddsId": 64116738131,
+              "text": "4:4",
+              "textId": 3302829855601,
+              "odds": 5100
+            },
+            {
+              "id": 4977103,
+              "oddsId": 64116738131,
+              "text": "",
+              "textId": 3311419790193,
+              "odds": 100
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 6431,
+          "follows": 49771,
+          "alternativeIds": [],
+          "categoryIds": [1, 6],
+          "subcategoryIds": [18],
+          "text": "REST Who will win the match?",
+          "textId": 2199023256195,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 420,
+          "tips": [
+            {
+              "id": 643101,
+              "oddsId": 64117001611,
+              "text": "1",
+              "textId": 3302829851267,
+              "odds": 340
+            },
+            {
+              "id": 643102,
+              "oddsId": 64117001611,
+              "text": "X",
+              "textId": 3307124818563,
+              "odds": 300
+            },
+            {
+              "id": 643103,
+              "oddsId": 64117001611,
+              "text": "2",
+              "textId": 3311419785859,
+              "odds": 200
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 6441,
+          "follows": 6431,
+          "alternativeIds": [],
+          "categoryIds": [5, 6],
+          "subcategoryIds": [17],
+          "text": "REST Who will win the 1st half?",
+          "textId": 2199023256196,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 451,
+          "tips": [
+            {
+              "id": 644101,
+              "oddsId": 64117034401,
+              "text": "1",
+              "textId": 3302829851268,
+              "odds": 500
+            },
+            {
+              "id": 644102,
+              "oddsId": 64117034401,
+              "text": "X",
+              "textId": 3307124818564,
+              "odds": 162
+            },
+            {
+              "id": 644103,
+              "oddsId": 64117034401,
+              "text": "2",
+              "textId": 3311419785860,
+              "odds": 325
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 6511,
+          "follows": 6441,
+          "alternativeIds": [],
+          "categoryIds": [2, 6],
+          "subcategoryIds": [19],
+          "text": "REST Over + / Under - 1.5",
+          "textId": 2199023256203,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 1.5,
+          "oddsBalance": 100,
+          "combiCat": 1,
+          "betnumber": 437,
+          "tips": [
+            {
+              "id": 651101,
+              "oddsId": 64117018781,
+              "text": "2+",
+              "textId": 3302829851275,
+              "odds": 150
+            },
+            {
+              "id": 651103,
+              "oddsId": 64117018781,
+              "text": "0-1",
+              "textId": 3311419785867,
+              "odds": 250
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 6421,
+          "follows": 6511,
+          "alternativeIds": [],
+          "categoryIds": [2, 6],
+          "subcategoryIds": [19],
+          "text": "REST Over + / Under - 2.5",
+          "textId": 2199023256194,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "anchor": 2.5,
+          "oddsBalance": 118,
+          "combiCat": 1,
+          "betnumber": 459,
+          "tips": [
+            {
+              "id": 642101,
+              "oddsId": 64117045561,
+              "text": "3+",
+              "textId": 3302829851266,
+              "odds": 262
+            },
+            {
+              "id": 642103,
+              "oddsId": 64117045561,
+              "text": "0-2",
+              "textId": 3311419785858,
+              "odds": 144
+            }
+          ],
+          "placeholders": []
+        },
+        {
+          "id": 6601,
+          "follows": 6421,
+          "alternativeIds": [],
+          "categoryIds": [3, 6],
+          "subcategoryIds": [16],
+          "text": "REST Who will score the next goal?",
+          "textId": 2199023256212,
+          "isPrimary": false,
+          "isRunningEvent": false,
+          "hasSubgroups": false,
+          "combiCat": 1,
+          "betnumber": 449,
+          "tips": [
+            {
+              "id": 660101,
+              "oddsId": 64117034381,
+              "text": "1",
+              "textId": 3302829851284,
+              "odds": 245
+            },
+            {
+              "id": 660102,
+              "oddsId": 64117034381,
+              "text": "no goal",
+              "textId": 3307124818580,
+              "odds": 720
+            },
+            {
+              "id": 660103,
+              "oddsId": 64117034381,
+              "text": "2",
+              "textId": 3311419785876,
+              "odds": 172
+            }
+          ],
+          "placeholders": []
+        }
+      ]
+    }
+  ]
+}
